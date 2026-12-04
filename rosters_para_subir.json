@@ -1,0 +1,14242 @@
+{
+ "version": "2026-12-03",
+ "fecha": "2026-12-03",
+ "descripcion": "Rosters de Diamante Sonoro: 108 equipos de 8 ligas con alineaciones, lanzadores y bancas con nombres reales. Lo descarga la opción «Actualizar rosters» del juego.",
+ "ligas": {
+  "MLB": [
+   {
+    "c": "ARI",
+    "n": "Arizona Diamondbacks",
+    "l": "N",
+    "b": [
+     [
+      "Corbin Carroll",
+      "RF",
+      ".259",
+      31,
+      8
+     ],
+     [
+      "Ketel Marte",
+      "2B",
+      ".283",
+      28,
+      9
+     ],
+     [
+      "Geraldo Perdomo",
+      "SS",
+      ".290",
+      20,
+      8
+     ],
+     [
+      "Josh Naylor",
+      "1B",
+      ".292",
+      11,
+      7
+     ],
+     [
+      "Eugenio Suárez",
+      "3B",
+      ".248",
+      36,
+      9
+     ],
+     [
+      "Lourdes Gurriel Jr.",
+      "LF",
+      ".248",
+      19,
+      5
+     ],
+     [
+      "Pavin Smith",
+      "DH",
+      ".258",
+      8,
+      7
+     ],
+     [
+      "Alek Thomas",
+      "CF",
+      ".249",
+      9,
+      3
+     ],
+     [
+      "José Herrera",
+      "C",
+      ".187",
+      2,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Zac Gallen",
+      "4.83",
+      4
+     ],
+     [
+      "Brandon Pfaadt",
+      "5.25",
+      3
+     ],
+     [
+      "Eduardo Rodríguez",
+      "5.02",
+      3
+     ],
+     [
+      "Ryne Nelson",
+      "3.39",
+      7
+     ],
+     [
+      "Merrill Kelly",
+      "3.22",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Gabriel Moreno",
+      "C",
+      ".285",
+      9,
+      5
+     ],
+     [
+      "Blaze Alexander",
+      "SS",
+      ".230",
+      7,
+      3
+     ],
+     [
+      "Jake McCarthy",
+      "CF",
+      ".204",
+      4,
+      1
+     ],
+     [
+      "Tim Tawa",
+      "2B",
+      ".201",
+      7,
+      2
+     ],
+     [
+      "Randal Grichuk",
+      "RF",
+      ".240",
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "ATL",
+    "n": "Atlanta Braves",
+    "l": "N",
+    "b": [
+     [
+      "Alex Verdugo",
+      "LF",
+      ".239",
+      0,
+      2
+     ],
+     [
+      "Austin Riley",
+      "3B",
+      ".260",
+      16,
+      5
+     ],
+     [
+      "Marcell Ozuna",
+      "DH",
+      ".232",
+      21,
+      6
+     ],
+     [
+      "Matt Olson",
+      "1B",
+      ".272",
+      29,
+      8
+     ],
+     [
+      "Sean Murphy",
+      "C",
+      ".199",
+      16,
+      5
+     ],
+     [
+      "Ozzie Albies",
+      "2B",
+      ".240",
+      16,
+      4
+     ],
+     [
+      "Michael Harris II",
+      "CF",
+      ".249",
+      20,
+      4
+     ],
+     [
+      "Eli White",
+      "OF",
+      ".234",
+      10,
+      4
+     ],
+     [
+      "Nick Allen",
+      "SS",
+      ".221",
+      0,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Bryce Elder",
+      "5.30",
+      3
+     ],
+     [
+      "Spencer Strider",
+      "4.45",
+      4
+     ],
+     [
+      "Grant Holmes",
+      "3.99",
+      6
+     ],
+     [
+      "Chris Sale",
+      "2.58",
+      9
+     ],
+     [
+      "Spencer Schwellenbach",
+      "3.09",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Drake Baldwin",
+      "C",
+      ".274",
+      19,
+      5
+     ],
+     [
+      "Ronald Acuña Jr.",
+      "RF",
+      ".290",
+      21,
+      7
+     ],
+     [
+      "Jurickson Profar",
+      "LF",
+      ".245",
+      14,
+      5
+     ],
+     [
+      "Nacho Alvarez Jr.",
+      "SS",
+      ".234",
+      2,
+      2
+     ],
+     [
+      "Ha-Seong Kim",
+      "SS",
+      ".253",
+      3,
+      3
+     ]
+    ]
+   },
+   {
+    "c": "BAL",
+    "n": "Baltimore Orioles",
+    "l": "A",
+    "b": [
+     [
+      "Jackson Holliday",
+      "2B",
+      ".242",
+      17,
+      4
+     ],
+     [
+      "Jordan Westburg",
+      "IF",
+      ".265",
+      17,
+      6
+     ],
+     [
+      "Gunnar Henderson",
+      "SS",
+      ".274",
+      17,
+      6
+     ],
+     [
+      "Ryan O'Hearn",
+      "1B",
+      ".283",
+      13,
+      7
+     ],
+     [
+      "Ramón Laureano",
+      "RF",
+      ".290",
+      15,
+      9
+     ],
+     [
+      "Colton Cowser",
+      "OF",
+      ".196",
+      16,
+      3
+     ],
+     [
+      "Tyler O'Neill",
+      "RF",
+      ".199",
+      9,
+      4
+     ],
+     [
+      "Cedric Mullins",
+      "CF",
+      ".229",
+      15,
+      5
+     ],
+     [
+      "Jacob Stallings",
+      "C",
+      ".114",
+      0,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Tomoyuki Sugano",
+      "4.64",
+      4
+     ],
+     [
+      "Dean Kremer",
+      "4.19",
+      5
+     ],
+     [
+      "Cade Povich",
+      "5.21",
+      3
+     ],
+     [
+      "Trevor Rogers",
+      "1.81",
+      10
+     ],
+     [
+      "Charlie Morton",
+      "5.42",
+      2
+     ]
+    ],
+    "s": [
+     [
+      "Ryan Mountcastle",
+      "1B",
+      ".250",
+      7,
+      2
+     ],
+     [
+      "Adley Rutschman",
+      "C",
+      ".220",
+      9,
+      3
+     ],
+     [
+      "Coby Mayo",
+      "1B",
+      ".217",
+      11,
+      3
+     ],
+     [
+      "Ramón Urías",
+      "3B",
+      ".248",
+      8,
+      3
+     ],
+     [
+      "Dylan Carlson",
+      "LF",
+      ".203",
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "BOS",
+    "n": "Boston Red Sox",
+    "l": "A",
+    "b": [
+     [
+      "Jarren Duran",
+      "LF",
+      ".256",
+      16,
+      6
+     ],
+     [
+      "Rafael Devers",
+      "DH",
+      ".272",
+      15,
+      9
+     ],
+     [
+      "Rob Refsnyder",
+      "RF",
+      ".269",
+      9,
+      7
+     ],
+     [
+      "Carlos Narváez",
+      "C",
+      ".241",
+      15,
+      5
+     ],
+     [
+      "Romy González",
+      "IF",
+      ".305",
+      9,
+      7
+     ],
+     [
+      "Abraham Toro",
+      "1B",
+      ".239",
+      7,
+      3
+     ],
+     [
+      "Trevor Story",
+      "SS",
+      ".263",
+      25,
+      5
+     ],
+     [
+      "Ceddanne Rafaela",
+      "CF",
+      ".249",
+      16,
+      5
+     ],
+     [
+      "Kristian Campbell",
+      "2B",
+      ".223",
+      6,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Garrett Crochet",
+      "2.59",
+      9
+     ],
+     [
+      "Brayan Bello",
+      "3.35",
+      7
+     ],
+     [
+      "Lucas Giolito",
+      "3.41",
+      7
+     ],
+     [
+      "Walker Buehler",
+      "5.45",
+      2
+     ],
+     [
+      "Hunter Dobbins",
+      "4.13",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Alex Bregman",
+      "3B",
+      ".273",
+      18,
+      5
+     ],
+     [
+      "Wilyer Abreu",
+      "RF",
+      ".247",
+      22,
+      5
+     ],
+     [
+      "Roman Anthony",
+      "RF",
+      ".292",
+      8,
+      6
+     ],
+     [
+      "Masataka Yoshida",
+      "LF",
+      ".266",
+      4,
+      3
+     ],
+     [
+      "David Hamilton",
+      "2B",
+      ".198",
+      6,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "CHC",
+    "n": "Chicago Cubs",
+    "l": "N",
+    "b": [
+     [
+      "Ian Happ",
+      "LF",
+      ".243",
+      23,
+      6
+     ],
+     [
+      "Kyle Tucker",
+      "RF",
+      ".266",
+      22,
+      8
+     ],
+     [
+      "Seiya Suzuki",
+      "DH",
+      ".245",
+      32,
+      7
+     ],
+     [
+      "Pete Crow-Armstrong",
+      "CF",
+      ".247",
+      31,
+      6
+     ],
+     [
+      "Dansby Swanson",
+      "SS",
+      ".244",
+      24,
+      5
+     ],
+     [
+      "Michael Busch",
+      "1B",
+      ".261",
+      34,
+      8
+     ],
+     [
+      "Nico Hoerner",
+      "2B",
+      ".297",
+      7,
+      5
+     ],
+     [
+      "Matt Shaw",
+      "3B",
+      ".226",
+      13,
+      4
+     ],
+     [
+      "Reese McGuire",
+      "C",
+      ".226",
+      9,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Matthew Boyd",
+      "3.21",
+      7
+     ],
+     [
+      "Colin Rea",
+      "3.95",
+      6
+     ],
+     [
+      "Shota Imanaga",
+      "3.73",
+      6
+     ],
+     [
+      "Jameson Taillon",
+      "3.68",
+      6
+     ],
+     [
+      "Cade Horton",
+      "2.67",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Carson Kelly",
+      "C",
+      ".249",
+      17,
+      4
+     ],
+     [
+      "Justin Turner",
+      "1B",
+      ".219",
+      3,
+      1
+     ],
+     [
+      "Jon Berti",
+      "3B",
+      ".210",
+      0,
+      1
+     ],
+     [
+      "Willi Castro",
+      "LF",
+      ".170",
+      1,
+      1
+     ],
+     [
+      "Miguel Amaya",
+      "C",
+      ".281",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CHW",
+    "n": "Chicago White Sox",
+    "l": "A",
+    "b": [
+     [
+      "Chase Meidroth",
+      "SS",
+      ".253",
+      5,
+      3
+     ],
+     [
+      "Kyle Teel",
+      "DH",
+      ".273",
+      8,
+      6
+     ],
+     [
+      "Colson Montgomery",
+      "SS",
+      ".239",
+      21,
+      8
+     ],
+     [
+      "Miguel Vargas",
+      "3B",
+      ".234",
+      16,
+      5
+     ],
+     [
+      "Edgar Quero",
+      "C",
+      ".268",
+      5,
+      4
+     ],
+     [
+      "Brooks Baldwin",
+      "OF",
+      ".240",
+      11,
+      4
+     ],
+     [
+      "Lenyn Sosa",
+      "2B",
+      ".264",
+      22,
+      5
+     ],
+     [
+      "Will Robertson",
+      "LF",
+      ".133",
+      0,
+      1
+     ],
+     [
+      "Dominic Fletcher",
+      "OF",
+      ".219",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Shane Smith",
+      "3.81",
+      6
+     ],
+     [
+      "Davis Martin",
+      "4.10",
+      5
+     ],
+     [
+      "Sean Burke",
+      "4.22",
+      5
+     ],
+     [
+      "Jonathan Cannon",
+      "5.82",
+      1
+     ],
+     [
+      "Aaron Civale",
+      "5.37",
+      2
+     ]
+    ],
+    "s": [
+     [
+      "Andrew Benintendi",
+      "LF",
+      ".240",
+      20,
+      4
+     ],
+     [
+      "Luis Robert Jr.",
+      "CF",
+      ".223",
+      14,
+      2
+     ],
+     [
+      "Mike Tauchman",
+      "RF",
+      ".263",
+      9,
+      4
+     ],
+     [
+      "Michael A. Taylor",
+      "RF",
+      ".200",
+      9,
+      2
+     ],
+     [
+      "Josh Rojas",
+      "3B",
+      ".180",
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "CIN",
+    "n": "Cincinnati Reds",
+    "l": "N",
+    "b": [
+     [
+      "TJ Friedl",
+      "CF",
+      ".261",
+      14,
+      5
+     ],
+     [
+      "Matt McLain",
+      "2B",
+      ".220",
+      15,
+      3
+     ],
+     [
+      "Elly De La Cruz",
+      "SS",
+      ".264",
+      22,
+      6
+     ],
+     [
+      "Austin Hays",
+      "LF",
+      ".266",
+      15,
+      6
+     ],
+     [
+      "Gavin Lux",
+      "DH",
+      ".269",
+      5,
+      5
+     ],
+     [
+      "Spencer Steer",
+      "1B",
+      ".238",
+      21,
+      5
+     ],
+     [
+      "Tyler Stephenson",
+      "C",
+      ".231",
+      13,
+      5
+     ],
+     [
+      "Will Benson",
+      "OF",
+      ".226",
+      12,
+      5
+     ],
+     [
+      "Noelvi Marté",
+      "RF",
+      ".263",
+      14,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Brady Singer",
+      "4.03",
+      5
+     ],
+     [
+      "Andrew Abbott",
+      "2.87",
+      8
+     ],
+     [
+      "Nick Lodolo",
+      "3.33",
+      7
+     ],
+     [
+      "Nick Martinez",
+      "4.45",
+      4
+     ],
+     [
+      "Hunter Greene",
+      "2.76",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Santiago Espinal",
+      "3B",
+      ".243",
+      0,
+      1
+     ],
+     [
+      "Jose Trevino",
+      "C",
+      ".238",
+      4,
+      2
+     ],
+     [
+      "Jake Fraley",
+      "RF",
+      ".232",
+      6,
+      3
+     ],
+     [
+      "Ke'Bryan Hayes",
+      "3B",
+      ".234",
+      3,
+      2
+     ],
+     [
+      "Christian Encarnacion-Strand",
+      "1B",
+      ".208",
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "CLE",
+    "n": "Cleveland Guardians",
+    "l": "A",
+    "b": [
+     [
+      "Steven Kwan",
+      "LF",
+      ".272",
+      11,
+      4
+     ],
+     [
+      "Angel Martínez",
+      "CF",
+      ".224",
+      11,
+      3
+     ],
+     [
+      "José Ramírez",
+      "3B",
+      ".283",
+      30,
+      8
+     ],
+     [
+      "Kyle Manzardo",
+      "DH",
+      ".234",
+      27,
+      6
+     ],
+     [
+      "Carlos Santana",
+      "1B",
+      ".225",
+      11,
+      3
+     ],
+     [
+      "Nolan Jones",
+      "RF",
+      ".211",
+      5,
+      2
+     ],
+     [
+      "Daniel Schneemann",
+      "2B",
+      ".206",
+      12,
+      3
+     ],
+     [
+      "Brayan Rocchio",
+      "MI",
+      ".233",
+      5,
+      3
+     ],
+     [
+      "Bo Naylor",
+      "C",
+      ".195",
+      14,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Tanner Bibee",
+      "4.24",
+      5
+     ],
+     [
+      "Gavin Williams",
+      "3.06",
+      8
+     ],
+     [
+      "Logan Allen",
+      "4.25",
+      5
+     ],
+     [
+      "Slade Cecconi",
+      "4.30",
+      5
+     ],
+     [
+      "Luis Ortiz",
+      "4.36",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Gabriel Arias",
+      "SS",
+      ".220",
+      11,
+      2
+     ],
+     [
+      "Austin Hedges",
+      "C",
+      ".161",
+      5,
+      1
+     ],
+     [
+      "Jhonkensy Noel",
+      "RF",
+      ".162",
+      6,
+      1
+     ],
+     [
+      "David Fry",
+      "1B",
+      ".171",
+      8,
+      1
+     ],
+     [
+      "Lane Thomas",
+      "CF",
+      ".160",
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "COL",
+    "n": "Colorado Rockies",
+    "l": "N",
+    "b": [
+     [
+      "Ezequiel Tovar",
+      "SS",
+      ".253",
+      9,
+      4
+     ],
+     [
+      "Hunter Goodman",
+      "C",
+      ".278",
+      31,
+      8
+     ],
+     [
+      "Blaine Crim",
+      "1B",
+      ".241",
+      5,
+      8
+     ],
+     [
+      "Jordan Beck",
+      "LF",
+      ".258",
+      16,
+      5
+     ],
+     [
+      "Brenton Doyle",
+      "CF",
+      ".233",
+      15,
+      3
+     ],
+     [
+      "Yanquiel Fernández",
+      "DH",
+      ".225",
+      4,
+      2
+     ],
+     [
+      "Kyle Karros",
+      "3B",
+      ".226",
+      1,
+      2
+     ],
+     [
+      "Warming Bernabel",
+      "1B",
+      ".252",
+      4,
+      4
+     ],
+     [
+      "Ryan Ritter",
+      "MI",
+      ".241",
+      1,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Kyle Freeland",
+      "4.98",
+      3
+     ],
+     [
+      "Germán Márquez",
+      "6.70",
+      1
+     ],
+     [
+      "Antonio Senzatela",
+      "6.65",
+      1
+     ],
+     [
+      "Chase Dollander",
+      "6.52",
+      1
+     ],
+     [
+      "Tanner Gordon",
+      "6.33",
+      1
+     ]
+    ],
+    "s": [
+     [
+      "Mickey Moniak",
+      "RF",
+      ".270",
+      24,
+      5
+     ],
+     [
+      "Tyler Freeman",
+      "RF",
+      ".281",
+      2,
+      3
+     ],
+     [
+      "Michael Toglia",
+      "1B",
+      ".190",
+      11,
+      2
+     ],
+     [
+      "Kyle Farmer",
+      "2B",
+      ".227",
+      8,
+      2
+     ],
+     [
+      "Orlando Arcia",
+      "SS",
+      ".203",
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "DET",
+    "n": "Detroit Tigers",
+    "l": "A",
+    "b": [
+     [
+      "Colt Keith",
+      "DH",
+      ".256",
+      13,
+      5
+     ],
+     [
+      "Gleyber Torres",
+      "2B",
+      ".256",
+      16,
+      5
+     ],
+     [
+      "Kerry Carpenter",
+      "OF",
+      ".252",
+      26,
+      6
+     ],
+     [
+      "Riley Greene",
+      "LF",
+      ".258",
+      36,
+      7
+     ],
+     [
+      "Spencer Torkelson",
+      "1B",
+      ".240",
+      31,
+      6
+     ],
+     [
+      "Wenceel Pérez",
+      "RF",
+      ".244",
+      13,
+      5
+     ],
+     [
+      "Zach McKinstry",
+      "3B",
+      ".259",
+      12,
+      6
+     ],
+     [
+      "Dillon Dingler",
+      "C",
+      ".278",
+      13,
+      6
+     ],
+     [
+      "Trey Sweeney",
+      "SS",
+      ".196",
+      6,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Tarik Skubal",
+      "2.21",
+      10
+     ],
+     [
+      "Jack Flaherty",
+      "4.64",
+      4
+     ],
+     [
+      "Casey Mize",
+      "3.87",
+      6
+     ],
+     [
+      "Reese Olson",
+      "3.15",
+      7
+     ],
+     [
+      "Keider Montero",
+      "4.37",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Javier Báez",
+      "CF",
+      ".257",
+      12,
+      3
+     ],
+     [
+      "Parker Meadows",
+      "CF",
+      ".215",
+      4,
+      2
+     ],
+     [
+      "Andy Ibáñez",
+      "3B",
+      ".239",
+      4,
+      2
+     ],
+     [
+      "Jahmai Jones",
+      "RF",
+      ".287",
+      7,
+      7
+     ],
+     [
+      "Jake Rogers",
+      "C",
+      ".187",
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "HOU",
+    "n": "Houston Astros",
+    "l": "A",
+    "b": [
+     [
+      "Jeremy Peña",
+      "SS",
+      ".304",
+      17,
+      8
+     ],
+     [
+      "Carlos Correa",
+      "3B",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Jose Altuve",
+      "2B",
+      ".265",
+      26,
+      6
+     ],
+     [
+      "Christian Walker",
+      "1B",
+      ".238",
+      27,
+      5
+     ],
+     [
+      "Yainer Diaz",
+      "C",
+      ".256",
+      20,
+      4
+     ],
+     [
+      "Ramón Urías",
+      "2B",
+      ".223",
+      3,
+      3
+     ],
+     [
+      "Mauricio Dubón",
+      "UT",
+      ".241",
+      7,
+      3
+     ],
+     [
+      "Cam Smith",
+      "RF",
+      ".236",
+      9,
+      4
+     ],
+     [
+      "Chas McCormick",
+      "CF",
+      ".210",
+      1,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Framber Valdez",
+      "3.66",
+      6
+     ],
+     [
+      "Hunter Brown",
+      "2.43",
+      9
+     ],
+     [
+      "Ryan Gusto",
+      "4.92",
+      3
+     ],
+     [
+      "Colton Gordon",
+      "5.34",
+      2
+     ],
+     [
+      "Jason Alexander",
+      "3.66",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Isaac Paredes",
+      "3B",
+      ".254",
+      20,
+      5
+     ],
+     [
+      "Victor Caratini",
+      "C",
+      ".259",
+      12,
+      4
+     ],
+     [
+      "Jake Meyers",
+      "CF",
+      ".292",
+      3,
+      4
+     ],
+     [
+      "Yordan Alvarez",
+      "LF",
+      ".273",
+      6,
+      5
+     ],
+     [
+      "Jesús Sánchez",
+      "RF",
+      ".199",
+      4,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "KCR",
+    "n": "Kansas City Royals",
+    "l": "A",
+    "b": [
+     [
+      "Jonathan India",
+      "2B",
+      ".233",
+      9,
+      4
+     ],
+     [
+      "Bobby Witt Jr.",
+      "SS",
+      ".295",
+      23,
+      8
+     ],
+     [
+      "Vinnie Pasquantino",
+      "1B",
+      ".264",
+      32,
+      7
+     ],
+     [
+      "Maikel Garcia",
+      "3B",
+      ".286",
+      16,
+      7
+     ],
+     [
+      "Salvador Perez",
+      "C",
+      ".236",
+      30,
+      5
+     ],
+     [
+      "Jac Caglianone",
+      "RF",
+      ".157",
+      7,
+      1
+     ],
+     [
+      "Nick Loftin",
+      "LF",
+      ".208",
+      4,
+      3
+     ],
+     [
+      "John Rave",
+      "OF",
+      ".196",
+      4,
+      2
+     ],
+     [
+      "Kyle Isbel",
+      "CF",
+      ".255",
+      4,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Michael Wacha",
+      "3.86",
+      6
+     ],
+     [
+      "Seth Lugo",
+      "4.15",
+      5
+     ],
+     [
+      "Michael Lorenzen",
+      "4.64",
+      4
+     ],
+     [
+      "Noah Cameron",
+      "2.99",
+      8
+     ],
+     [
+      "Kris Bubic",
+      "2.55",
+      9
+     ]
+    ],
+    "s": [
+     [
+      "Michael Massey",
+      "2B",
+      ".244",
+      3,
+      1
+     ],
+     [
+      "Drew Waters",
+      "LF",
+      ".243",
+      1,
+      1
+     ],
+     [
+      "Adam Frazier",
+      "2B",
+      ".283",
+      4,
+      3
+     ],
+     [
+      "Mike Yastrzemski",
+      "RF",
+      ".237",
+      9,
+      5
+     ],
+     [
+      "Mark Canha",
+      "LF",
+      ".212",
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "LAA",
+    "n": "Los Angeles Angels",
+    "l": "A",
+    "b": [
+     [
+      "Taylor Ward",
+      "LF",
+      ".228",
+      36,
+      6
+     ],
+     [
+      "Luis Rengifo",
+      "2B",
+      ".238",
+      9,
+      3
+     ],
+     [
+      "Mike Trout",
+      "DH",
+      ".232",
+      26,
+      7
+     ],
+     [
+      "Jorge Soler",
+      "RF",
+      ".215",
+      12,
+      4
+     ],
+     [
+      "Logan O'Hoppe",
+      "C",
+      ".213",
+      19,
+      3
+     ],
+     [
+      "Nolan Schanuel",
+      "1B",
+      ".264",
+      12,
+      5
+     ],
+     [
+      "Kyren Paris",
+      "UT",
+      ".190",
+      6,
+      3
+     ],
+     [
+      "Jo Adell",
+      "CF",
+      ".236",
+      37,
+      6
+     ],
+     [
+      "Tim Anderson",
+      "MI",
+      ".205",
+      0,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Yusei Kikuchi",
+      "3.99",
+      6
+     ],
+     [
+      "José Soriano",
+      "4.26",
+      5
+     ],
+     [
+      "Kyle Hendricks",
+      "4.76",
+      4
+     ],
+     [
+      "Tyler Anderson",
+      "4.56",
+      4
+     ],
+     [
+      "Jack Kochanowicz",
+      "6.81",
+      1
+     ]
+    ],
+    "s": [
+     [
+      "Zach Neto",
+      "SS",
+      ".257",
+      26,
+      5
+     ],
+     [
+      "Yoán Moncada",
+      "3B",
+      ".234",
+      12,
+      5
+     ],
+     [
+      "Travis d'Arnaud",
+      "C",
+      ".197",
+      6,
+      1
+     ],
+     [
+      "Christian Moore",
+      "2B",
+      ".198",
+      7,
+      2
+     ],
+     [
+      "Bryce Teodosio",
+      "CF",
+      ".203",
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "LAD",
+    "n": "Los Angeles Dodgers",
+    "l": "N",
+    "b": [
+     [
+      "Shohei Ohtani",
+      "DH",
+      ".282",
+      55,
+      10
+     ],
+     [
+      "Mookie Betts",
+      "SS",
+      ".258",
+      20,
+      5
+     ],
+     [
+      "Freddie Freeman",
+      "1B",
+      ".295",
+      24,
+      8
+     ],
+     [
+      "Will Smith",
+      "C",
+      ".296",
+      17,
+      9
+     ],
+     [
+      "Teoscar Hernández",
+      "RF",
+      ".247",
+      25,
+      5
+     ],
+     [
+      "Max Muncy",
+      "3B",
+      ".243",
+      19,
+      8
+     ],
+     [
+      "Andy Pages",
+      "CF",
+      ".272",
+      27,
+      6
+     ],
+     [
+      "Michael Conforto",
+      "LF",
+      ".199",
+      12,
+      3
+     ],
+     [
+      "Tommy Edman",
+      "2B",
+      ".225",
+      13,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Yoshinobu Yamamoto",
+      "2.49",
+      9
+     ],
+     [
+      "Clayton Kershaw",
+      "3.36",
+      7
+     ],
+     [
+      "Dustin May",
+      "4.85",
+      4
+     ],
+     [
+      "Tyler Glasnow",
+      "3.19",
+      7
+     ],
+     [
+      "Shohei Ohtani",
+      "2.87",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Miguel Rojas",
+      "2B",
+      ".262",
+      7,
+      3
+     ],
+     [
+      "Enrique Hernández",
+      "1B",
+      ".203",
+      10,
+      2
+     ],
+     [
+      "Hyeseong Kim",
+      "2B",
+      ".280",
+      3,
+      3
+     ],
+     [
+      "Dalton Rushing",
+      "C",
+      ".204",
+      4,
+      1
+     ],
+     [
+      "Alex Freeland",
+      "SS",
+      ".190",
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "MIA",
+    "n": "Miami Marlins",
+    "l": "N",
+    "b": [
+     [
+      "Xavier Edwards",
+      "2B",
+      ".283",
+      3,
+      4
+     ],
+     [
+      "Jesús Sánchez",
+      "RF",
+      ".256",
+      10,
+      5
+     ],
+     [
+      "Otto Lopez",
+      "SS",
+      ".246",
+      15,
+      4
+     ],
+     [
+      "Agustín Ramírez",
+      "C",
+      ".231",
+      21,
+      4
+     ],
+     [
+      "Kyle Stowers",
+      "LF",
+      ".288",
+      25,
+      9
+     ],
+     [
+      "Eric Wagaman",
+      "1B",
+      ".250",
+      9,
+      4
+     ],
+     [
+      "Liam Hicks",
+      "UT",
+      ".247",
+      6,
+      4
+     ],
+     [
+      "Connor Norby",
+      "3B",
+      ".251",
+      8,
+      4
+     ],
+     [
+      "Dane Myers",
+      "CF",
+      ".235",
+      6,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Sandy Alcantara",
+      "5.36",
+      2
+     ],
+     [
+      "Edward Cabrera",
+      "3.53",
+      7
+     ],
+     [
+      "Cal Quantrill",
+      "5.50",
+      2
+     ],
+     [
+      "Eury Pérez",
+      "4.25",
+      5
+     ],
+     [
+      "Janson Junk",
+      "4.17",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Javier Sanoja",
+      "2B",
+      ".243",
+      6,
+      3
+     ],
+     [
+      "Heriberto Hernández",
+      "LF",
+      ".266",
+      10,
+      5
+     ],
+     [
+      "Jakob Marsee",
+      "CF",
+      ".292",
+      5,
+      6
+     ],
+     [
+      "Graham Pauley",
+      "3B",
+      ".224",
+      4,
+      3
+     ],
+     [
+      "Nick Fortes",
+      "C",
+      ".240",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "MIL",
+    "n": "Milwaukee Brewers",
+    "l": "N",
+    "b": [
+     [
+      "Sal Frelick",
+      "RF",
+      ".288",
+      12,
+      6
+     ],
+     [
+      "Jackson Chourio",
+      "CF",
+      ".270",
+      21,
+      6
+     ],
+     [
+      "Christian Yelich",
+      "DH",
+      ".264",
+      29,
+      7
+     ],
+     [
+      "William Contreras",
+      "C",
+      ".260",
+      17,
+      6
+     ],
+     [
+      "Brice Turang",
+      "2B",
+      ".288",
+      18,
+      6
+     ],
+     [
+      "Rhys Hoskins",
+      "1B",
+      ".237",
+      12,
+      5
+     ],
+     [
+      "Isaac Collins",
+      "LF",
+      ".263",
+      9,
+      6
+     ],
+     [
+      "Caleb Durbin",
+      "3B",
+      ".256",
+      11,
+      5
+     ],
+     [
+      "Joey Ortiz",
+      "SS",
+      ".230",
+      7,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Freddy Peralta",
+      "2.70",
+      8
+     ],
+     [
+      "Quinn Priester",
+      "3.32",
+      7
+     ],
+     [
+      "Jose Quintana",
+      "3.96",
+      6
+     ],
+     [
+      "Chad Patrick",
+      "3.53",
+      7
+     ],
+     [
+      "Jacob Misiorowski",
+      "4.36",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Andrew Vaughn",
+      "1B",
+      ".308",
+      9,
+      6
+     ],
+     [
+      "Jake Bauers",
+      "1B",
+      ".235",
+      7,
+      4
+     ],
+     [
+      "Blake Perkins",
+      "CF",
+      ".226",
+      3,
+      2
+     ],
+     [
+      "Andruw Monasterio",
+      "SS",
+      ".270",
+      4,
+      4
+     ],
+     [
+      "Eric Haase",
+      "C",
+      ".229",
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "MIN",
+    "n": "Minnesota Twins",
+    "l": "A",
+    "b": [
+     [
+      "Byron Buxton",
+      "CF",
+      ".264",
+      35,
+      8
+     ],
+     [
+      "Trevor Larnach",
+      "DH",
+      ".250",
+      17,
+      5
+     ],
+     [
+      "Ty France",
+      "1B",
+      ".251",
+      6,
+      4
+     ],
+     [
+      "Brooks Lee",
+      "IF",
+      ".236",
+      16,
+      3
+     ],
+     [
+      "Carlos Correa",
+      "SS",
+      ".267",
+      7,
+      4
+     ],
+     [
+      "Willi Castro",
+      "UT",
+      ".245",
+      10,
+      5
+     ],
+     [
+      "Royce Lewis",
+      "3B",
+      ".237",
+      13,
+      4
+     ],
+     [
+      "Harrison Bader",
+      "LF",
+      ".258",
+      12,
+      6
+     ],
+     [
+      "Christian Vázquez",
+      "C",
+      ".189",
+      3,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Joe Ryan",
+      "3.42",
+      7
+     ],
+     [
+      "Bailey Ober",
+      "5.10",
+      3
+     ],
+     [
+      "Simeon Woods Richardson",
+      "4.04",
+      5
+     ],
+     [
+      "Chris Paddack",
+      "4.95",
+      3
+     ],
+     [
+      "Zebby Matthews",
+      "5.56",
+      2
+     ]
+    ],
+    "s": [
+     [
+      "Ryan Jeffers",
+      "C",
+      ".266",
+      9,
+      4
+     ],
+     [
+      "Kody Clemens",
+      "2B",
+      ".216",
+      19,
+      4
+     ],
+     [
+      "Matt Wallner",
+      "RF",
+      ".202",
+      22,
+      4
+     ],
+     [
+      "Luke Keaschall",
+      "2B",
+      ".302",
+      4,
+      5
+     ],
+     [
+      "Edouard Julien",
+      "2B",
+      ".220",
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "NYM",
+    "n": "New York Mets",
+    "l": "N",
+    "b": [
+     [
+      "Francisco Lindor",
+      "SS",
+      ".267",
+      31,
+      7
+     ],
+     [
+      "Juan Soto",
+      "RF",
+      ".263",
+      43,
+      9
+     ],
+     [
+      "Brandon Nimmo",
+      "LF",
+      ".262",
+      25,
+      6
+     ],
+     [
+      "Pete Alonso",
+      "1B",
+      ".272",
+      38,
+      8
+     ],
+     [
+      "Jeff McNeil",
+      "2B",
+      ".243",
+      12,
+      5
+     ],
+     [
+      "Mark Vientos",
+      "3B",
+      ".233",
+      17,
+      4
+     ],
+     [
+      "Brett Baty",
+      "3B",
+      ".254",
+      18,
+      5
+     ],
+     [
+      "Luis Torrens",
+      "C",
+      ".226",
+      5,
+      3
+     ],
+     [
+      "Cedric Mullins",
+      "CF",
+      ".182",
+      2,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Clay Holmes",
+      "3.53",
+      7
+     ],
+     [
+      "David Peterson",
+      "4.22",
+      5
+     ],
+     [
+      "Kodai Senga",
+      "3.02",
+      8
+     ],
+     [
+      "Griffin Canning",
+      "3.77",
+      6
+     ],
+     [
+      "Tylor Megill",
+      "3.95",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Tyrone Taylor",
+      "CF",
+      ".223",
+      2,
+      1
+     ],
+     [
+      "Starling Marte",
+      "LF",
+      ".270",
+      9,
+      4
+     ],
+     [
+      "Francisco Alvarez",
+      "C",
+      ".256",
+      11,
+      5
+     ],
+     [
+      "Luisangel Acuña",
+      "2B",
+      ".234",
+      0,
+      1
+     ],
+     [
+      "Ronny Mauricio",
+      "3B",
+      ".226",
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "NYY",
+    "n": "New York Yankees",
+    "l": "A",
+    "b": [
+     [
+      "Trent Grisham",
+      "CF",
+      ".235",
+      34,
+      7
+     ],
+     [
+      "Ben Rice",
+      "DH",
+      ".255",
+      26,
+      7
+     ],
+     [
+      "Aaron Judge",
+      "RF",
+      ".331",
+      53,
+      10
+     ],
+     [
+      "Cody Bellinger",
+      "OF",
+      ".272",
+      29,
+      7
+     ],
+     [
+      "Jazz Chisholm Jr.",
+      "2B",
+      ".242",
+      31,
+      7
+     ],
+     [
+      "Jasson Domínguez",
+      "LF",
+      ".257",
+      10,
+      5
+     ],
+     [
+      "Anthony Volpe",
+      "SS",
+      ".212",
+      19,
+      4
+     ],
+     [
+      "Ryan McMahon",
+      "3B",
+      ".208",
+      4,
+      3
+     ],
+     [
+      "Austin Wells",
+      "C",
+      ".219",
+      21,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Carlos Rodón",
+      "3.09",
+      8
+     ],
+     [
+      "Will Warren",
+      "4.44",
+      5
+     ],
+     [
+      "Max Fried",
+      "2.86",
+      8
+     ],
+     [
+      "Clarke Schmidt",
+      "3.32",
+      7
+     ],
+     [
+      "Cam Schlittler",
+      "2.96",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Paul Goldschmidt",
+      "1B",
+      ".274",
+      10,
+      4
+     ],
+     [
+      "Giancarlo Stanton",
+      "DH",
+      ".273",
+      24,
+      7
+     ],
+     [
+      "Oswald Peraza",
+      "3B",
+      ".152",
+      3,
+      1
+     ],
+     [
+      "DJ LeMahieu",
+      "2B",
+      ".266",
+      2,
+      3
+     ],
+     [
+      "Oswaldo Cabrera",
+      "3B",
+      ".243",
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "ATH",
+    "n": "Athletics",
+    "l": "A",
+    "b": [
+     [
+      "Lawrence Butler",
+      "RF",
+      ".234",
+      21,
+      5
+     ],
+     [
+      "Jacob Wilson",
+      "SS",
+      ".311",
+      13,
+      7
+     ],
+     [
+      "Brent Rooker",
+      "DH",
+      ".262",
+      30,
+      7
+     ],
+     [
+      "Nick Kurtz",
+      "1B",
+      ".290",
+      36,
+      10
+     ],
+     [
+      "Shea Langeliers",
+      "C",
+      ".277",
+      31,
+      8
+     ],
+     [
+      "Tyler Soderstrom",
+      "LF",
+      ".276",
+      25,
+      7
+     ],
+     [
+      "Max Muncy",
+      "IF",
+      ".214",
+      9,
+      3
+     ],
+     [
+      "Zack Gelof",
+      "2B",
+      ".174",
+      2,
+      1
+     ],
+     [
+      "Denzel Clarke",
+      "CF",
+      ".230",
+      3,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Jeffrey Springs",
+      "4.11",
+      5
+     ],
+     [
+      "Luis Severino",
+      "4.54",
+      4
+     ],
+     [
+      "JP Sears",
+      "4.95",
+      3
+     ],
+     [
+      "Jacob Lopez",
+      "4.08",
+      5
+     ],
+     [
+      "J.T. Ginn",
+      "5.08",
+      3
+     ]
+    ],
+    "s": [
+     [
+      "JJ Bleday",
+      "CF",
+      ".212",
+      14,
+      3
+     ],
+     [
+      "Luis Urías",
+      "2B",
+      ".230",
+      8,
+      2
+     ],
+     [
+      "Miguel Andujar",
+      "LF",
+      ".298",
+      6,
+      4
+     ],
+     [
+      "Max Schuemann",
+      "3B",
+      ".197",
+      2,
+      1
+     ],
+     [
+      "Gio Urshela",
+      "3B",
+      ".238",
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "PHI",
+    "n": "Philadelphia Phillies",
+    "l": "N",
+    "b": [
+     [
+      "Bryson Stott",
+      "2B",
+      ".257",
+      13,
+      5
+     ],
+     [
+      "Trea Turner",
+      "SS",
+      ".304",
+      15,
+      7
+     ],
+     [
+      "Bryce Harper",
+      "1B",
+      ".261",
+      27,
+      8
+     ],
+     [
+      "Kyle Schwarber",
+      "DH",
+      ".240",
+      56,
+      10
+     ],
+     [
+      "Nick Castellanos",
+      "RF",
+      ".250",
+      17,
+      4
+     ],
+     [
+      "Max Kepler",
+      "LF",
+      ".216",
+      18,
+      4
+     ],
+     [
+      "J.T. Realmuto",
+      "C",
+      ".257",
+      12,
+      4
+     ],
+     [
+      "Alec Bohm",
+      "3B",
+      ".287",
+      11,
+      5
+     ],
+     [
+      "Brandon Marsh",
+      "CF",
+      ".280",
+      11,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Cristopher Sánchez",
+      "2.50",
+      9
+     ],
+     [
+      "Jesús Luzardo",
+      "3.92",
+      6
+     ],
+     [
+      "Ranger Suarez",
+      "3.20",
+      7
+     ],
+     [
+      "Zack Wheeler",
+      "2.71",
+      8
+     ],
+     [
+      "Taijuan Walker",
+      "4.08",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Edmundo Sosa",
+      "2B",
+      ".276",
+      11,
+      4
+     ],
+     [
+      "Otto Kemp",
+      "LF",
+      ".234",
+      8,
+      3
+     ],
+     [
+      "Harrison Bader",
+      "LF",
+      ".305",
+      5,
+      5
+     ],
+     [
+      "Johan Rojas",
+      "CF",
+      ".224",
+      1,
+      1
+     ],
+     [
+      "Weston Wilson",
+      "LF",
+      ".198",
+      5,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "PIT",
+    "n": "Pittsburgh Pirates",
+    "l": "N",
+    "b": [
+     [
+      "Oneil Cruz",
+      "CF",
+      ".200",
+      20,
+      4
+     ],
+     [
+      "Bryan Reynolds",
+      "RF",
+      ".245",
+      16,
+      5
+     ],
+     [
+      "Andrew McCutchen",
+      "DH",
+      ".239",
+      13,
+      4
+     ],
+     [
+      "Enmanuel Valdéz",
+      "1B",
+      ".209",
+      2,
+      3
+     ],
+     [
+      "Joey Bart",
+      "C",
+      ".249",
+      4,
+      4
+     ],
+     [
+      "Ke'Bryan Hayes",
+      "3B",
+      ".236",
+      2,
+      1
+     ],
+     [
+      "Adam Frazier",
+      "2B",
+      ".255",
+      3,
+      3
+     ],
+     [
+      "Tommy Pham",
+      "LF",
+      ".245",
+      10,
+      4
+     ],
+     [
+      "Isiah Kiner-Falefa",
+      "SS",
+      ".264",
+      1,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Paul Skenes",
+      "1.97",
+      10
+     ],
+     [
+      "Mitch Keller",
+      "4.19",
+      5
+     ],
+     [
+      "Andrew Heaney",
+      "5.39",
+      2
+     ],
+     [
+      "Bailey Falter",
+      "3.73",
+      6
+     ],
+     [
+      "Mike Burrows",
+      "3.94",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Nick Gonzales",
+      "2B",
+      ".260",
+      5,
+      2
+     ],
+     [
+      "Spencer Horwitz",
+      "1B",
+      ".272",
+      11,
+      5
+     ],
+     [
+      "Jared Triolo",
+      "SS",
+      ".227",
+      7,
+      3
+     ],
+     [
+      "Henry Davis",
+      "C",
+      ".167",
+      7,
+      1
+     ],
+     [
+      "Alexander Canario",
+      "LF",
+      ".218",
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "SDP",
+    "n": "San Diego Padres",
+    "l": "N",
+    "b": [
+     [
+      "Fernando Tatis Jr.",
+      "RF",
+      ".268",
+      25,
+      7
+     ],
+     [
+      "Luis Arraez",
+      "1B",
+      ".292",
+      8,
+      5
+     ],
+     [
+      "Manny Machado",
+      "3B",
+      ".275",
+      27,
+      7
+     ],
+     [
+      "Ryan O'Hearn",
+      "DH",
+      ".276",
+      4,
+      5
+     ],
+     [
+      "Xander Bogaerts",
+      "SS",
+      ".263",
+      11,
+      5
+     ],
+     [
+      "Gavin Sheets",
+      "LF",
+      ".252",
+      19,
+      5
+     ],
+     [
+      "Ramón Laureano",
+      "LF",
+      ".269",
+      9,
+      7
+     ],
+     [
+      "Jake Cronenworth",
+      "2B",
+      ".246",
+      11,
+      5
+     ],
+     [
+      "Freddy Fermin",
+      "C",
+      ".244",
+      2,
+      3
+     ]
+    ],
+    "p": [
+     [
+      "Dylan Cease",
+      "4.55",
+      4
+     ],
+     [
+      "Nick Pivetta",
+      "2.87",
+      8
+     ],
+     [
+      "Randy Vásquez",
+      "3.84",
+      6
+     ],
+     [
+      "Michael King",
+      "3.44",
+      7
+     ],
+     [
+      "Yu Darvish",
+      "5.38",
+      2
+     ]
+    ],
+    "s": [
+     [
+      "Jackson Merrill",
+      "CF",
+      ".264",
+      16,
+      4
+     ],
+     [
+      "Jose Iglesias",
+      "2B",
+      ".229",
+      3,
+      1
+     ],
+     [
+      "Elias Díaz",
+      "C",
+      ".204",
+      9,
+      1
+     ],
+     [
+      "Martín Maldonado",
+      "C",
+      ".204",
+      4,
+      1
+     ],
+     [
+      "Tyler Wade",
+      "CF",
+      ".206",
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "c": "SEA",
+    "n": "Seattle Mariners",
+    "l": "A",
+    "b": [
+     [
+      "Randy Arozarena",
+      "LF",
+      ".238",
+      27,
+      6
+     ],
+     [
+      "Cal Raleigh",
+      "C",
+      ".247",
+      60,
+      10
+     ],
+     [
+      "Julio Rodríguez",
+      "CF",
+      ".267",
+      32,
+      7
+     ],
+     [
+      "Josh Naylor",
+      "1B",
+      ".299",
+      9,
+      7
+     ],
+     [
+      "Eugenio Suárez",
+      "3B",
+      ".189",
+      13,
+      4
+     ],
+     [
+      "Jorge Polanco",
+      "DH",
+      ".265",
+      26,
+      7
+     ],
+     [
+      "Dominic Canzone",
+      "RF",
+      ".300",
+      11,
+      8
+     ],
+     [
+      "J.P. Crawford",
+      "SS",
+      ".265",
+      12,
+      5
+     ],
+     [
+      "Cole Young",
+      "2B",
+      ".211",
+      4,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Luis Castillo",
+      "3.54",
+      7
+     ],
+     [
+      "Bryan Woo",
+      "2.94",
+      8
+     ],
+     [
+      "Logan Gilbert",
+      "3.44",
+      7
+     ],
+     [
+      "George Kirby",
+      "4.21",
+      5
+     ],
+     [
+      "Bryce Miller",
+      "5.68",
+      2
+     ]
+    ],
+    "s": [
+     [
+      "Ben Williamson",
+      "3B",
+      ".253",
+      1,
+      1
+     ],
+     [
+      "Mitch Garver",
+      "C",
+      ".209",
+      9,
+      2
+     ],
+     [
+      "Dylan Moore",
+      "2B",
+      ".193",
+      9,
+      2
+     ],
+     [
+      "Luke Raley",
+      "RF",
+      ".202",
+      4,
+      2
+     ],
+     [
+      "Donovan Solano",
+      "1B",
+      ".252",
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "SFG",
+    "n": "San Francisco Giants",
+    "l": "N",
+    "b": [
+     [
+      "Mike Yastrzemski",
+      "RF",
+      ".231",
+      8,
+      4
+     ],
+     [
+      "Willy Adames",
+      "SS",
+      ".225",
+      30,
+      5
+     ],
+     [
+      "Jung Hoo Lee",
+      "CF",
+      ".266",
+      8,
+      5
+     ],
+     [
+      "Matt Chapman",
+      "3B",
+      ".231",
+      21,
+      6
+     ],
+     [
+      "Heliot Ramos",
+      "LF",
+      ".256",
+      21,
+      5
+     ],
+     [
+      "LaMonte Wade Jr.",
+      "1B",
+      ".167",
+      1,
+      1
+     ],
+     [
+      "Wilmer Flores",
+      "DH",
+      ".241",
+      16,
+      4
+     ],
+     [
+      "Patrick Bailey",
+      "C",
+      ".222",
+      6,
+      2
+     ],
+     [
+      "Tyler Fitzgerald",
+      "2B",
+      ".217",
+      4,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Logan Webb",
+      "3.22",
+      7
+     ],
+     [
+      "Robbie Ray",
+      "3.65",
+      6
+     ],
+     [
+      "Justin Verlander",
+      "3.85",
+      6
+     ],
+     [
+      "Landen Roupp",
+      "3.80",
+      6
+     ],
+     [
+      "Hayden Birdsong",
+      "4.80",
+      4
+     ]
+    ],
+    "s": [
+     [
+      "Rafael Devers",
+      "DH",
+      ".236",
+      20,
+      5
+     ],
+     [
+      "Casey Schmitt",
+      "3B",
+      ".237",
+      12,
+      3
+     ],
+     [
+      "Dominic Smith",
+      "1B",
+      ".284",
+      5,
+      4
+     ],
+     [
+      "Christian Koss",
+      "2B",
+      ".264",
+      3,
+      3
+     ],
+     [
+      "Luis Matos",
+      "RF",
+      ".221",
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "c": "STL",
+    "n": "St. Louis Cardinals",
+    "l": "N",
+    "b": [
+     [
+      "Brendan Donovan",
+      "2B",
+      ".287",
+      10,
+      6
+     ],
+     [
+      "Iván Herrera",
+      "DH",
+      ".284",
+      19,
+      7
+     ],
+     [
+      "Alec Burleson",
+      "UT",
+      ".290",
+      18,
+      7
+     ],
+     [
+      "Willson Contreras",
+      "1B",
+      ".257",
+      20,
+      6
+     ],
+     [
+      "Nolan Arenado",
+      "3B",
+      ".237",
+      12,
+      4
+     ],
+     [
+      "Masyn Winn",
+      "SS",
+      ".253",
+      9,
+      4
+     ],
+     [
+      "Jordan Walker",
+      "RF",
+      ".215",
+      6,
+      2
+     ],
+     [
+      "Pedro Pagés",
+      "C",
+      ".230",
+      11,
+      3
+     ],
+     [
+      "Victor Scott II",
+      "CF",
+      ".216",
+      5,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Sonny Gray",
+      "4.28",
+      5
+     ],
+     [
+      "Andre Pallante",
+      "5.31",
+      3
+     ],
+     [
+      "Miles Mikolas",
+      "4.84",
+      4
+     ],
+     [
+      "Matthew Liberatore",
+      "4.21",
+      5
+     ],
+     [
+      "Erick Fedde",
+      "5.22",
+      3
+     ]
+    ],
+    "s": [
+     [
+      "Lars Nootbaar",
+      "LF",
+      ".234",
+      13,
+      3
+     ],
+     [
+      "Nolan Gorman",
+      "2B",
+      ".205",
+      14,
+      3
+     ],
+     [
+      "Thomas Saggese",
+      "2B",
+      ".258",
+      2,
+      2
+     ],
+     [
+      "Yohel Pozo",
+      "C",
+      ".231",
+      5,
+      2
+     ],
+     [
+      "José Fermín",
+      "2B",
+      ".283",
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TBR",
+    "n": "Tampa Bay Rays",
+    "l": "A",
+    "b": [
+     [
+      "Chandler Simpson",
+      "CF",
+      ".295",
+      0,
+      4
+     ],
+     [
+      "Yandy Díaz",
+      "DH",
+      ".300",
+      25,
+      8
+     ],
+     [
+      "Brandon Lowe",
+      "2B",
+      ".256",
+      31,
+      6
+     ],
+     [
+      "Junior Caminero",
+      "3B",
+      ".264",
+      45,
+      8
+     ],
+     [
+      "Josh Lowe",
+      "RF",
+      ".220",
+      11,
+      3
+     ],
+     [
+      "Jake Mangum",
+      "OF",
+      ".296",
+      3,
+      4
+     ],
+     [
+      "Hunter Feduccia",
+      "C",
+      ".151",
+      0,
+      1
+     ],
+     [
+      "Carson Williams",
+      "SS",
+      ".172",
+      5,
+      2
+     ],
+     [
+      "Bob Seymour",
+      "1B",
+      ".205",
+      1,
+      1
+     ]
+    ],
+    "p": [
+     [
+      "Ryan Pepiot",
+      "3.86",
+      6
+     ],
+     [
+      "Shane Baz",
+      "4.87",
+      4
+     ],
+     [
+      "Drew Rasmussen",
+      "2.76",
+      8
+     ],
+     [
+      "Zack Littell",
+      "3.58",
+      6
+     ],
+     [
+      "Taj Bradley",
+      "4.61",
+      4
+     ]
+    ],
+    "s": [
+     [
+      "Jonathan Aranda",
+      "1B",
+      ".316",
+      14,
+      6
+     ],
+     [
+      "Taylor Walls",
+      "SS",
+      ".220",
+      4,
+      1
+     ],
+     [
+      "Christopher Morel",
+      "LF",
+      ".219",
+      11,
+      3
+     ],
+     [
+      "Danny Jansen",
+      "C",
+      ".204",
+      11,
+      3
+     ],
+     [
+      "Kameron Misner",
+      "CF",
+      ".213",
+      5,
+      2
+     ]
+    ]
+   },
+   {
+    "c": "TEX",
+    "n": "Texas Rangers",
+    "l": "A",
+    "b": [
+     [
+      "Marcus Semien",
+      "2B",
+      ".230",
+      15,
+      4
+     ],
+     [
+      "Corey Seager",
+      "SS",
+      ".271",
+      21,
+      8
+     ],
+     [
+      "Wyatt Langford",
+      "LF",
+      ".241",
+      22,
+      6
+     ],
+     [
+      "Joc Pederson",
+      "DH",
+      ".181",
+      9,
+      2
+     ],
+     [
+      "Adolis García",
+      "RF",
+      ".227",
+      19,
+      4
+     ],
+     [
+      "Jake Burger",
+      "1B",
+      ".236",
+      16,
+      4
+     ],
+     [
+      "Josh Smith",
+      "IF",
+      ".251",
+      10,
+      4
+     ],
+     [
+      "Jonah Heim",
+      "C",
+      ".213",
+      11,
+      2
+     ],
+     [
+      "Leody Taveras",
+      "CF",
+      ".241",
+      1,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Jacob deGrom",
+      "2.97",
+      8
+     ],
+     [
+      "Patrick Corbin",
+      "4.40",
+      5
+     ],
+     [
+      "Jack Leiter",
+      "3.86",
+      6
+     ],
+     [
+      "Nathan Eovaldi",
+      "1.73",
+      10
+     ],
+     [
+      "Tyler Mahle",
+      "2.18",
+      10
+     ]
+    ],
+    "s": [
+     [
+      "Josh Jung",
+      "3B",
+      ".251",
+      14,
+      3
+     ],
+     [
+      "Kyle Higashioka",
+      "C",
+      ".241",
+      11,
+      3
+     ],
+     [
+      "Ezequiel Duran",
+      "SS",
+      ".224",
+      0,
+      1
+     ],
+     [
+      "Evan Carter",
+      "CF",
+      ".247",
+      5,
+      4
+     ],
+     [
+      "Sam Haggerty",
+      "CF",
+      ".253",
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "c": "TOR",
+    "n": "Toronto Blue Jays",
+    "l": "A",
+    "b": [
+     [
+      "Bo Bichette",
+      "SS",
+      ".311",
+      18,
+      8
+     ],
+     [
+      "Vladimir Guerrero Jr.",
+      "1B",
+      ".292",
+      23,
+      8
+     ],
+     [
+      "Anthony Santander",
+      "DH",
+      ".175",
+      6,
+      1
+     ],
+     [
+      "Andrés Giménez",
+      "2B",
+      ".210",
+      7,
+      2
+     ],
+     [
+      "Alejandro Kirk",
+      "C",
+      ".282",
+      15,
+      6
+     ],
+     [
+      "George Springer",
+      "DH",
+      ".309",
+      32,
+      10
+     ],
+     [
+      "Will Wagner",
+      "3B",
+      ".237",
+      0,
+      3
+     ],
+     [
+      "Ernie Clement",
+      "IF",
+      ".277",
+      9,
+      5
+     ],
+     [
+      "Alan Roden",
+      "LF",
+      ".204",
+      1,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Kevin Gausman",
+      "3.59",
+      6
+     ],
+     [
+      "Chris Bassitt",
+      "3.96",
+      6
+     ],
+     [
+      "José Berríos",
+      "4.17",
+      5
+     ],
+     [
+      "Max Scherzer",
+      "5.19",
+      3
+     ],
+     [
+      "Eric Lauer",
+      "3.18",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Addison Barger",
+      "3B",
+      ".243",
+      21,
+      4
+     ],
+     [
+      "Nathan Lukes",
+      "RF",
+      ".255",
+      12,
+      4
+     ],
+     [
+      "Myles Straw",
+      "CF",
+      ".262",
+      4,
+      3
+     ],
+     [
+      "Daulton Varsho",
+      "CF",
+      ".238",
+      20,
+      5
+     ],
+     [
+      "Davis Schneider",
+      "LF",
+      ".234",
+      11,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "WSN",
+    "n": "Washington Nationals",
+    "l": "N",
+    "b": [
+     [
+      "CJ Abrams",
+      "SS",
+      ".257",
+      19,
+      5
+     ],
+     [
+      "James Wood",
+      "LF",
+      ".256",
+      31,
+      7
+     ],
+     [
+      "Nathaniel Lowe",
+      "1B",
+      ".216",
+      16,
+      4
+     ],
+     [
+      "Keibert Ruiz",
+      "C",
+      ".247",
+      2,
+      2
+     ],
+     [
+      "Luis García Jr.",
+      "2B",
+      ".252",
+      16,
+      4
+     ],
+     [
+      "Josh Bell",
+      "DH",
+      ".237",
+      22,
+      5
+     ],
+     [
+      "Dylan Crews",
+      "RF",
+      ".208",
+      10,
+      3
+     ],
+     [
+      "José Tena",
+      "3B",
+      ".243",
+      0,
+      4
+     ],
+     [
+      "Jacob Young",
+      "CF",
+      ".231",
+      2,
+      2
+     ]
+    ],
+    "p": [
+     [
+      "Jake Irvin",
+      "5.70",
+      2
+     ],
+     [
+      "Mitchell Parker",
+      "5.68",
+      2
+     ],
+     [
+      "MacKenzie Gore",
+      "4.17",
+      5
+     ],
+     [
+      "Brad Lord",
+      "4.34",
+      5
+     ],
+     [
+      "Trevor Williams",
+      "6.21",
+      1
+     ]
+    ],
+    "s": [
+     [
+      "Daylen Lile",
+      "RF",
+      ".299",
+      9,
+      6
+     ],
+     [
+      "Riley Adams",
+      "C",
+      ".186",
+      8,
+      1
+     ],
+     [
+      "Brady House",
+      "3B",
+      ".234",
+      4,
+      1
+     ],
+     [
+      "Alex Call",
+      "RF",
+      ".274",
+      3,
+      4
+     ],
+     [
+      "Robert Hassell III",
+      "CF",
+      ".223",
+      3,
+      1
+     ]
+    ]
+   }
+  ],
+  "CUB": [
+   {
+    "c": "IND",
+    "n": "Industriales de La Habana",
+    "b": [
+     [
+      "Pedro Roque",
+      "C",
+      ".275",
+      4,
+      6
+     ],
+     [
+      "Yasmani Tomás",
+      "1B",
+      ".315",
+      12,
+      9
+     ],
+     [
+      "Jorge Alomá",
+      "2B",
+      ".300",
+      3,
+      7
+     ],
+     [
+      "Roberto Acevedo",
+      "3B",
+      ".295",
+      6,
+      7
+     ],
+     [
+      "Ángel Hechevarría",
+      "SS",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Yasiel Santoya",
+      "DH",
+      ".290",
+      8,
+      7
+     ],
+     [
+      "Roberto Álvarez",
+      "LF",
+      ".305",
+      5,
+      7
+     ],
+     [
+      "Yosvani Peñalver",
+      "CF",
+      ".280",
+      2,
+      6
+     ],
+     [
+      "Ariel Hechevarría",
+      "RF",
+      ".310",
+      7,
+      8
+     ]
+    ],
+    "p": [
+     [
+      "Andy Vargas",
+      "3.20",
+      8
+     ],
+     [
+      "Pavel Hernández",
+      "3.65",
+      7
+     ],
+     [
+      "Raymond Figueredo",
+      "3.40",
+      8
+     ],
+     [
+      "Frank Herrera",
+      "3.85",
+      6
+     ],
+     [
+      "Rafael Perdomo",
+      "4.10",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Yoangel La O",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Andy de Armas",
+      "SS",
+      ".260",
+      1,
+      5
+     ],
+     [
+      "Ariel Sánchez",
+      "LF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Dayron Miranda",
+      "RF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Yaser Mesa",
+      "2B",
+      ".255",
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "SCU",
+    "n": "Avispas de Santiago de Cuba",
+    "b": [
+     [
+      "Alexander Llanes",
+      "C",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Eduardo García",
+      "1B",
+      ".294",
+      14,
+      8
+     ],
+     [
+      "Maikol Poll",
+      "2B",
+      ".288",
+      0,
+      5
+     ],
+     [
+      "Euclides Pérez",
+      "3B",
+      ".251",
+      2,
+      5
+     ],
+     [
+      "Andy Rodríguez",
+      "SS",
+      ".275",
+      1,
+      5
+     ],
+     [
+      "Edilse Silva",
+      "DH",
+      ".330",
+      8,
+      8
+     ],
+     [
+      "Yoelkis Guibert",
+      "LF",
+      ".316",
+      7,
+      9
+     ],
+     [
+      "Francisco Martínez",
+      "CF",
+      ".281",
+      5,
+      7
+     ],
+     [
+      "Yoel Yanqui",
+      "RF",
+      ".300",
+      6,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Alberto Bisset",
+      "3.90",
+      7
+     ],
+     [
+      "Dany Betancourt",
+      "4.05",
+      7
+     ],
+     [
+      "Wilber Reyna",
+      "4.20",
+      6
+     ],
+     [
+      "Osvaldo Acuña",
+      "4.35",
+      6
+     ],
+     [
+      "Carlos Font",
+      "4.50",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Osvaldo Duany",
+      "C",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Jeison Martínez",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Pedro Poll",
+      "CF",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Luis Orlando Veranes",
+      "LF",
+      ".270",
+      4,
+      5
+     ],
+     [
+      "Adriel Labrada",
+      "2B",
+      ".260",
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "VCL",
+    "n": "Leopardos de Villa Clara",
+    "b": [
+     [
+      "Jonathan Acosta",
+      "C",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Cristian Rodríguez",
+      "1B",
+      ".295",
+      7,
+      7
+     ],
+     [
+      "Yuri Fernández",
+      "2B",
+      ".280",
+      1,
+      6
+     ],
+     [
+      "Ariel Díaz Paret",
+      "3B",
+      ".270",
+      4,
+      6
+     ],
+     [
+      "Ronaldo Pérez",
+      "SS",
+      ".275",
+      3,
+      6
+     ],
+     [
+      "Mailon Tomás Alonso",
+      "DH",
+      ".320",
+      10,
+      8
+     ],
+     [
+      "Elisel Arrechavaleta",
+      "LF",
+      ".290",
+      4,
+      6
+     ],
+     [
+      "Luis Darío Machado",
+      "CF",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Yoasniel Pérez",
+      "RF",
+      ".265",
+      3,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Freddy Asiel Álvarez",
+      "3.30",
+      9
+     ],
+     [
+      "Alain Sánchez",
+      "3.80",
+      7
+     ],
+     [
+      "Darío Sarduy",
+      "4.10",
+      6
+     ],
+     [
+      "Osdany Rodríguez",
+      "4.25",
+      6
+     ],
+     [
+      "Randy Cueto",
+      "4.40",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Yoan Montenegro",
+      "C",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Enmanuel Sañudo",
+      "3B",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Cristian Moré",
+      "CF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Osman Caruncho",
+      "LF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Elio Álvarez",
+      "2B",
+      ".260",
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "CAM",
+    "n": "Toros de Camagüey",
+    "b": [
+     [
+      "Carlos Matos",
+      "C",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Hubert Sánchez",
+      "2B",
+      ".328",
+      2,
+      7
+     ],
+     [
+      "Yordanis Samón",
+      "1B",
+      ".404",
+      3,
+      9
+     ],
+     [
+      "Rafael Álvarez",
+      "3B",
+      ".338",
+      3,
+      7
+     ],
+     [
+      "Yasmani Velázquez",
+      "DH",
+      ".333",
+      2,
+      7
+     ],
+     [
+      "Reinaldo Almanza",
+      "LF",
+      ".280",
+      2,
+      6
+     ],
+     [
+      "Michael Thompson",
+      "CF",
+      ".275",
+      3,
+      6
+     ],
+     [
+      "Leonardo Casado",
+      "RF",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Yonathan Martínez",
+      "SS",
+      ".265",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Dariel Góngora",
+      "3.70",
+      7
+     ],
+     [
+      "Luis Miguel Vázquez",
+      "3.55",
+      7
+     ],
+     [
+      "Fernando Betanzos",
+      "3.30",
+      7
+     ],
+     [
+      "José Ramón Rodríguez",
+      "3.45",
+      8
+     ],
+     [
+      "Rodolfo Sorís",
+      "3.95",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Erminio Escobar",
+      "C",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Alexander Ayala",
+      "2B",
+      ".325",
+      10,
+      9
+     ],
+     [
+      "Lisván Fajardo",
+      "SS",
+      ".260",
+      1,
+      5
+     ],
+     [
+      "Leonel Moas",
+      "DH",
+      ".295",
+      9,
+      7
+     ],
+     [
+      "Danny Luaces",
+      "RF",
+      ".290",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "HOL",
+    "n": "Cachorros de Holguín",
+    "b": [
+     [
+      "Nelson Batista",
+      "C",
+      ".196",
+      1,
+      4
+     ],
+     [
+      "Lázaro Cedeño",
+      "1B",
+      ".300",
+      8,
+      7
+     ],
+     [
+      "Yordan Manduley",
+      "2B",
+      ".352",
+      4,
+      8
+     ],
+     [
+      "Michel Gorgüet",
+      "3B",
+      ".294",
+      3,
+      6
+     ],
+     [
+      "Adriel Hechavarría",
+      "SS",
+      ".239",
+      0,
+      4
+     ],
+     [
+      "Luis Raúl Domínguez",
+      "DH",
+      ".348",
+      2,
+      7
+     ],
+     [
+      "Yasiel González",
+      "LF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Edward Magaña",
+      "CF",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Juan Christian Onofre",
+      "RF",
+      ".275",
+      3,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Wilson Paredes",
+      "3.75",
+      7
+     ],
+     [
+      "Carlos Alberto Santiesteban",
+      "4.00",
+      6
+     ],
+     [
+      "Jesús Enrique Pérez",
+      "4.20",
+      6
+     ],
+     [
+      "Michel Cabrera",
+      "4.35",
+      5
+     ],
+     [
+      "José Antonio Sánchez",
+      "4.50",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Carlos Barrabí",
+      "C",
+      ".240",
+      1,
+      4
+     ],
+     [
+      "Ernesto Torres",
+      "SS",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "Luis Miguel Santiesteban",
+      "CF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Andrys Agüero",
+      "LF",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Richard Oliva",
+      "3B",
+      ".255",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "GRA",
+    "n": "Alazanes de Granma",
+    "b": [
+     [
+      "Robert Morales",
+      "C",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Guillermo Avilés",
+      "1B",
+      ".346",
+      12,
+      9
+     ],
+     [
+      "Osvaldo Abreu",
+      "2B",
+      ".315",
+      4,
+      8
+     ],
+     [
+      "Yulieski Remón",
+      "3B",
+      ".305",
+      6,
+      7
+     ],
+     [
+      "Leonardo Alarcón",
+      "SS",
+      ".280",
+      2,
+      6
+     ],
+     [
+      "Alfredo Despaigne",
+      "DH",
+      ".390",
+      14,
+      10
+     ],
+     [
+      "Roel Santos",
+      "LF",
+      ".325",
+      3,
+      8
+     ],
+     [
+      "Alexquemer Sánchez",
+      "CF",
+      ".320",
+      11,
+      8
+     ],
+     [
+      "Darián Palma",
+      "RF",
+      ".295",
+      5,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "César García",
+      "3.60",
+      8
+     ],
+     [
+      "Yoel Mogena",
+      "4.00",
+      6
+     ],
+     [
+      "Juan Danilo Pérez",
+      "4.15",
+      6
+     ],
+     [
+      "Sammy Benítez",
+      "4.30",
+      5
+     ],
+     [
+      "Leandro David Bellas",
+      "4.45",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Dayron Estrada",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Pedro Almeida",
+      "1B",
+      ".280",
+      5,
+      6
+     ],
+     [
+      "Dairon Blanco",
+      "LF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Yulián Milán",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Ernesto Pérez",
+      "RF",
+      ".270",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "LTU",
+    "n": "Leñadores de Las Tunas",
+    "b": [
+     [
+      "Yosvani Alarcón",
+      "C",
+      ".317",
+      11,
+      9
+     ],
+     [
+      "Yordanis Alarcón",
+      "1B",
+      ".402",
+      6,
+      9
+     ],
+     [
+      "Yudier Rondón",
+      "2B",
+      ".300",
+      3,
+      7
+     ],
+     [
+      "Roberto Baldoquín",
+      "3B",
+      ".402",
+      8,
+      9
+     ],
+     [
+      "Jean Baldoquín",
+      "SS",
+      ".294",
+      2,
+      6
+     ],
+     [
+      "Rafael Viñales",
+      "DH",
+      ".330",
+      14,
+      9
+     ],
+     [
+      "Héctor Castillo",
+      "LF",
+      ".404",
+      0,
+      8
+     ],
+     [
+      "Yuniesky Larduet",
+      "CF",
+      ".310",
+      4,
+      7
+     ],
+     [
+      "Denis Peña",
+      "RF",
+      ".295",
+      6,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Alberto Pablo Civil",
+      "3.15",
+      9
+     ],
+     [
+      "Alejandro Meneses",
+      "3.55",
+      7
+     ],
+     [
+      "Keniel Ferraz",
+      "3.70",
+      7
+     ],
+     [
+      "Rodolfo Díaz",
+      "3.85",
+      7
+     ],
+     [
+      "Eliander Bravo",
+      "4.00",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Oberto Coca",
+      "C",
+      ".255",
+      2,
+      4
+     ],
+     [
+      "Henry Quintero",
+      "3B",
+      ".330",
+      6,
+      7
+     ],
+     [
+      "Yunior Otero",
+      "2B",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Yasser Izaguirre",
+      "LF",
+      ".290",
+      2,
+      6
+     ],
+     [
+      "Luis Antonio Pérez",
+      "SS",
+      ".260",
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "PRI",
+    "n": "Vegueros de Pinar del Río",
+    "b": [
+     [
+      "Jorge Yoan Rojas",
+      "C",
+      ".320",
+      5,
+      7
+     ],
+     [
+      "William Saavedra",
+      "1B",
+      ".467",
+      12,
+      10
+     ],
+     [
+      "Alexei Ramírez",
+      "2B",
+      ".392",
+      12,
+      10
+     ],
+     [
+      "Frank Raúl González",
+      "3B",
+      ".300",
+      6,
+      7
+     ],
+     [
+      "Tailon Sánchez",
+      "SS",
+      ".280",
+      2,
+      6
+     ],
+     [
+      "Juan Carlos Arencibia",
+      "DH",
+      ".295",
+      7,
+      7
+     ],
+     [
+      "Luis Pablo Acosta",
+      "LF",
+      ".310",
+      4,
+      7
+     ],
+     [
+      "Yoannis Moreno",
+      "CF",
+      ".285",
+      3,
+      6
+     ],
+     [
+      "Lázaro Páez",
+      "RF",
+      ".270",
+      2,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Liván Moinelo",
+      "2.50",
+      10
+     ],
+     [
+      "Raidel Martínez",
+      "2.20",
+      10
+     ],
+     [
+      "Frank Luis Medina",
+      "3.40",
+      8
+     ],
+     [
+      "Yan Carlos García",
+      "3.80",
+      7
+     ],
+     [
+      "Frank Abel Álvarez",
+      "4.05",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Yasiel Agete",
+      "C",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Juan Manuel Pérez",
+      "2B",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Lester Benitez",
+      "LF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Rolando Martínez",
+      "3B",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Ronaldo Pérez",
+      "RF",
+      ".265",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "MTZ",
+    "n": "Cocodrilos de Matanzas",
+    "b": [
+     [
+      "Ariel Martínez",
+      "C",
+      ".300",
+      8,
+      8
+     ],
+     [
+      "Yurisbel Gracial",
+      "1B",
+      ".335",
+      13,
+      9
+     ],
+     [
+      "Aníbal Medina",
+      "2B",
+      ".290",
+      2,
+      6
+     ],
+     [
+      "Yariel Duque",
+      "3B",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Adrián Jesús Pérez",
+      "SS",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Eduardo Blanco",
+      "DH",
+      ".327",
+      11,
+      8
+     ],
+     [
+      "José Amaury Noroña",
+      "LF",
+      ".320",
+      15,
+      9
+     ],
+     [
+      "Esteban Terry",
+      "CF",
+      ".305",
+      4,
+      7
+     ],
+     [
+      "José de Jesús Prens",
+      "RF",
+      ".285",
+      3,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Yoennis Yera",
+      "3.10",
+      9
+     ],
+     [
+      "Renner Rivero",
+      "3.50",
+      8
+     ],
+     [
+      "Noelvis Entenza",
+      "3.75",
+      7
+     ],
+     [
+      "Armando Dueñas",
+      "4.00",
+      6
+     ],
+     [
+      "Denis Quesada",
+      "4.20",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Andrys Pérez",
+      "C",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Luis A. Sánchez",
+      "SS",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Brayan Peña",
+      "LF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Hanyelo Videt",
+      "CF",
+      ".280",
+      2,
+      5
+     ],
+     [
+      "Juan Miguel Martínez",
+      "3B",
+      ".260",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "SSP",
+    "n": "Gallos de Sancti Spíritus",
+    "b": [
+     [
+      "Yaidel Guerra",
+      "C",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Yaser García",
+      "1B",
+      ".295",
+      7,
+      7
+     ],
+     [
+      "Erien Sánchez",
+      "2B",
+      ".285",
+      1,
+      6
+     ],
+     [
+      "Rodolexis Moreno",
+      "3B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Liuben Gallo",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Frederich Cepeda",
+      "DH",
+      ".340",
+      9,
+      9
+     ],
+     [
+      "Frederich Cepeda Jr.",
+      "LF",
+      ".300",
+      5,
+      7
+     ],
+     [
+      "Rey Richard Ricardo",
+      "CF",
+      ".280",
+      2,
+      6
+     ],
+     [
+      "Daniel González",
+      "RF",
+      ".290",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Yohanys Hernández",
+      "3.55",
+      7
+     ],
+     [
+      "Yankiel Mauri",
+      "2.90",
+      9
+     ],
+     [
+      "Ariel Zerguera",
+      "3.90",
+      7
+     ],
+     [
+      "Yanieski Duardo",
+      "3.20",
+      8
+     ],
+     [
+      "José Isaías Grandales",
+      "4.10",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Osdany Llorente",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Lázaro Fernández",
+      "LF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Alejandro Rodríguez",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Delvis Hernández",
+      "RF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Miguel Martinez",
+      "1B",
+      ".275",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CFG",
+    "n": "Elefantes de Cienfuegos",
+    "b": [
+     [
+      "Richel López",
+      "C",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Luis Vicente Mateo",
+      "1B",
+      ".295",
+      6,
+      6
+     ],
+     [
+      "José Manuel Oramas",
+      "2B",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Yoel Darce",
+      "3B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Erisbel Arruebarruena",
+      "SS",
+      ".290",
+      8,
+      7
+     ],
+     [
+      "Félix Rodríguez",
+      "DH",
+      ".315",
+      9,
+      7
+     ],
+     [
+      "Jorge Zuñiga",
+      "LF",
+      ".280",
+      3,
+      5
+     ],
+     [
+      "Alain Soto",
+      "CF",
+      ".275",
+      2,
+      5
+     ],
+     [
+      "Yordan Artiles",
+      "RF",
+      ".265",
+      2,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Raikol Suárez",
+      "3.85",
+      7
+     ],
+     [
+      "Hermes González",
+      "4.10",
+      6
+     ],
+     [
+      "Islay Sotolongo",
+      "4.25",
+      6
+     ],
+     [
+      "Alex Pérez",
+      "4.40",
+      5
+     ],
+     [
+      "Kevin Hernández",
+      "4.55",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Pedro González",
+      "C",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Erick Acevedo",
+      "SS",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "Yosimar Quintana",
+      "CF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Alberto Terry",
+      "LF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Raul Pérez",
+      "3B",
+      ".255",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "CAV",
+    "n": "Tigres de Ciego de Ávila",
+    "b": [
+     [
+      "Fernando De la Paz",
+      "C",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Lázaro Ramos",
+      "1B",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Jonathan Bridón Sarduy",
+      "2B",
+      ".285",
+      1,
+      6
+     ],
+     [
+      "Ronaldo Castillo",
+      "3B",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Reinaldo Espinoza",
+      "SS",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Osvaldo Vázquez",
+      "DH",
+      ".300",
+      15,
+      8
+     ],
+     [
+      "Asniel Jiménez",
+      "LF",
+      ".295",
+      5,
+      6
+     ],
+     [
+      "Jociel Mojena",
+      "CF",
+      ".275",
+      2,
+      5
+     ],
+     [
+      "Erick Abreu",
+      "RF",
+      ".285",
+      3,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Kevin Soto",
+      "2.95",
+      9
+     ],
+     [
+      "Vladimir García",
+      "3.30",
+      8
+     ],
+     [
+      "Liomil González",
+      "3.65",
+      7
+     ],
+     [
+      "Yankiel Tamayo",
+      "3.90",
+      7
+     ],
+     [
+      "Leonardo Reyes",
+      "4.15",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Alfredo Ramos",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Juan Ramón Florido",
+      "LF",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Jorge Luis Contreras",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Roberley Pérez",
+      "RF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Danny López",
+      "2B",
+      ".260",
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "GTM",
+    "n": "Indios de Guantánamo",
+    "b": [
+     [
+      "Yasmunany Velázquez",
+      "C",
+      ".240",
+      1,
+      4
+     ],
+     [
+      "Leovanis Brooks",
+      "1B",
+      ".275",
+      5,
+      5
+     ],
+     [
+      "Alexis Laborde",
+      "2B",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Andrés de la Cruz",
+      "3B",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Greyson Bergery",
+      "SS",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "Robert Luis Delgado",
+      "DH",
+      ".300",
+      10,
+      7
+     ],
+     [
+      "Leonelkis Escalante",
+      "LF",
+      ".285",
+      3,
+      5
+     ],
+     [
+      "Biorgelvis Roque",
+      "CF",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Victor Manuel Denis",
+      "RF",
+      ".275",
+      2,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Enyer Fernández",
+      "4.20",
+      6
+     ],
+     [
+      "Fernando Sánchez",
+      "4.40",
+      5
+     ],
+     [
+      "Yohandro Daudinot",
+      "4.55",
+      5
+     ],
+     [
+      "Joel Tejeda",
+      "4.70",
+      4
+     ],
+     [
+      "Randi Salazar",
+      "4.85",
+      4
+     ]
+    ],
+    "s": [
+     [
+      "Carlos Arturo Suarez",
+      "C",
+      ".240",
+      0,
+      3
+     ],
+     [
+      "Yoelkis Baró",
+      "2B",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "Raúl Hechavarría",
+      "LF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Jhonatan Marsal",
+      "SS",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Juan Carlos Negret",
+      "RF",
+      ".265",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "IJV",
+    "n": "Piratas de Isla de la Juventud",
+    "b": [
+     [
+      "César Vega",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Luis Felipe Rivera",
+      "1B",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Boris Javier Madrazo",
+      "2B",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Minardo Dieguez",
+      "3B",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Alexander Almarales",
+      "SS",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "José Luis Bring",
+      "DH",
+      ".285",
+      5,
+      6
+     ],
+     [
+      "Maykel Manuel Valdés",
+      "LF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Lesdian Antonio Coello",
+      "CF",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Gabriel Valdés",
+      "RF",
+      ".265",
+      2,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Yunier Gamboa",
+      "3.95",
+      7
+     ],
+     [
+      "Yordanis García",
+      "4.15",
+      6
+     ],
+     [
+      "Yadier Garay",
+      "3.50",
+      7
+     ],
+     [
+      "Lázaro Guerrero",
+      "4.35",
+      5
+     ],
+     [
+      "Roberto Rodríguez",
+      "4.50",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Misael Cañete",
+      "C",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Andro Carreño",
+      "SS",
+      ".260",
+      1,
+      4
+     ],
+     [
+      "Mario Miranda",
+      "3B",
+      ".265",
+      2,
+      4
+     ],
+     [
+      "Alexander Cuenca",
+      "2B",
+      ".250",
+      0,
+      3
+     ],
+     [
+      "Luis Miguel Rodríguez",
+      "LF",
+      ".270",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "MAY",
+    "n": "Huracanes de Mayabeque",
+    "b": [
+     [
+      "Lázaro Ponce",
+      "C",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Jonathan Martínez",
+      "1B",
+      ".300",
+      7,
+      7
+     ],
+     [
+      "William González",
+      "2B",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Lázaro Capote",
+      "3B",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Kevin Gamboa",
+      "SS",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Dennys Laza",
+      "DH",
+      ".325",
+      10,
+      8
+     ],
+     [
+      "Alexander Pozo",
+      "LF",
+      ".315",
+      6,
+      8
+     ],
+     [
+      "Frank Alfonso",
+      "CF",
+      ".280",
+      2,
+      5
+     ],
+     [
+      "Yoassan Guillen",
+      "RF",
+      ".290",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Yadián Martínez",
+      "3.45",
+      8
+     ],
+     [
+      "José I. Bermúdez",
+      "3.90",
+      7
+     ],
+     [
+      "Albert Valladares",
+      "4.10",
+      6
+     ],
+     [
+      "Adrián R. Sosa",
+      "4.30",
+      5
+     ],
+     [
+      "Anyalsel Álvarez",
+      "4.45",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Yaidier Ruíz",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Dayron López",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Marcel Rodríguez",
+      "LF",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Maikol Barroso",
+      "RF",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Lázaro Hernández",
+      "3B",
+      ".260",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "ART",
+    "n": "Cazadores de Artemisa",
+    "b": [
+     [
+      "Andy Cosme",
+      "C",
+      ".295",
+      5,
+      7
+     ],
+     [
+      "José Antonio Jiménez",
+      "1B",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Julio César Olivera",
+      "2B",
+      ".280",
+      1,
+      5
+     ],
+     [
+      "Dayán García",
+      "3B",
+      ".285",
+      3,
+      6
+     ],
+     [
+      "Osbel Pacheco",
+      "SS",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Osmel Solano",
+      "DH",
+      ".305",
+      8,
+      7
+     ],
+     [
+      "Lázaro Dayán Pérez",
+      "LF",
+      ".295",
+      4,
+      6
+     ],
+     [
+      "Yansue Moré",
+      "CF",
+      ".285",
+      2,
+      6
+     ],
+     [
+      "Fernando Rodríguez",
+      "RF",
+      ".275",
+      3,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Yunieski García",
+      "3.35",
+      8
+     ],
+     [
+      "Geonel Gutiérrez",
+      "3.60",
+      8
+     ],
+     [
+      "Andy Luis Pérez",
+      "3.85",
+      7
+     ],
+     [
+      "José Ángel García",
+      "3.20",
+      8
+     ],
+     [
+      "Israel Sánchez",
+      "3.95",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Brayan Mera",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Dainel Lopez",
+      "2B",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Armando Balaguer",
+      "LF",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Yasel Veranes",
+      "RF",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Yonathan Guevara",
+      "SS",
+      ".260",
+      1,
+      4
+     ]
+    ]
+   }
+  ],
+  "DOM": [
+   {
+    "c": "LIC",
+    "n": "Tigres del Licey",
+    "b": [
+     [
+      "Emilio Bonifacio",
+      "CF",
+      ".291",
+      1,
+      8
+     ],
+     [
+      "Jordan Lawlar",
+      "SS",
+      ".237",
+      3,
+      7
+     ],
+     [
+      "Sergio Alcántara",
+      "2B",
+      ".278",
+      3,
+      7
+     ],
+     [
+      "Jair Camargo",
+      "C",
+      ".323",
+      3,
+      8
+     ],
+     [
+      "Ramón Hernández",
+      "1B",
+      ".250",
+      3,
+      7
+     ],
+     [
+      "Dawel Lugo",
+      "3B",
+      ".280",
+      1,
+      6
+     ],
+     [
+      "Daniel Johnson",
+      "RF",
+      ".229",
+      1,
+      6
+     ],
+     [
+      "Domingo Leyba",
+      "DH",
+      ".268",
+      2,
+      6
+     ],
+     [
+      "Ángel Ortiz",
+      "LF",
+      ".276",
+      2,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "César Valdez",
+      "3.60",
+      7
+     ],
+     [
+      "Radhamés Liz",
+      "1.64",
+      9
+     ],
+     [
+      "Steve Moyers",
+      "2.45",
+      8
+     ],
+     [
+      "Nico Tellache",
+      "2.45",
+      7
+     ],
+     [
+      "Jean Carlos Mejía",
+      "2.85",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Francisco Mejía",
+      "C",
+      ".260",
+      5,
+      6
+     ],
+     [
+      "Mel Rojas Jr.",
+      "LF",
+      ".275",
+      8,
+      7
+     ],
+     [
+      "Arístides Aquino",
+      "RF",
+      ".250",
+      10,
+      6
+     ],
+     [
+      "Robel García",
+      "2B",
+      ".240",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "AGU",
+    "n": "Águilas Cibaeñas",
+    "b": [
+     [
+      "Jonathan Villar",
+      "3B",
+      ".252",
+      3,
+      7
+     ],
+     [
+      "Ezequiel Durán",
+      "2B",
+      ".303",
+      3,
+      8
+     ],
+     [
+      "J.C. Escarra",
+      "C",
+      ".363",
+      3,
+      10
+     ],
+     [
+      "Aderlin Rodríguez",
+      "1B",
+      ".323",
+      8,
+      10
+     ],
+     [
+      "Jerar Encarnación",
+      "RF",
+      ".297",
+      4,
+      8
+     ],
+     [
+      "Alexander Canario",
+      "LF",
+      ".304",
+      4,
+      8
+     ],
+     [
+      "Erick Mejía",
+      "CF",
+      ".289",
+      5,
+      8
+     ],
+     [
+      "Juan Lagares",
+      "DH",
+      ".319",
+      2,
+      7
+     ],
+     [
+      "César Prieto",
+      "SS",
+      ".262",
+      0,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Enny Romero",
+      "1.24",
+      10
+     ],
+     [
+      "José Ureña",
+      "3.85",
+      7
+     ],
+     [
+      "Jhan Maríñez",
+      "2.50",
+      8
+     ],
+     [
+      "Pedro Strop",
+      "3.20",
+      7
+     ],
+     [
+      "Dinelson Lamet",
+      "4.50",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Geraldo Perdomo",
+      "SS",
+      ".270",
+      3,
+      7
+     ],
+     [
+      "Starlin Castro",
+      "2B",
+      ".280",
+      5,
+      7
+     ],
+     [
+      "Yairo Muñoz",
+      "3B",
+      ".260",
+      4,
+      6
+     ],
+     [
+      "Leody Taveras",
+      "CF",
+      ".260",
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "ESC",
+    "n": "Leones del Escogido",
+    "b": [
+     [
+      "Erik González",
+      "SS",
+      ".295",
+      0,
+      7
+     ],
+     [
+      "Jean Segura",
+      "2B",
+      ".287",
+      2,
+      8
+     ],
+     [
+      "Junior Caminero",
+      "3B",
+      ".424",
+      0,
+      9
+     ],
+     [
+      "José Marmolejos",
+      "1B",
+      ".272",
+      1,
+      7
+     ],
+     [
+      "Junior Lake",
+      "CF",
+      ".242",
+      2,
+      7
+     ],
+     [
+      "Ramón Laureano",
+      "RF",
+      ".259",
+      1,
+      7
+     ],
+     [
+      "Franchy Cordero",
+      "LF",
+      ".279",
+      2,
+      7
+     ],
+     [
+      "Yamaico Navarro",
+      "DH",
+      ".231",
+      2,
+      6
+     ],
+     [
+      "Pedro Severino",
+      "C",
+      ".241",
+      0,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Johnny Cueto",
+      "1.20",
+      10
+     ],
+     [
+      "Víctor Santos",
+      "1.54",
+      9
+     ],
+     [
+      "Phillips Valdez",
+      "4.46",
+      6
+     ],
+     [
+      "Jeurys Familia",
+      "2.45",
+      7
+     ],
+     [
+      "Alex Colomé",
+      "3.50",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Franmil Reyes",
+      "DH",
+      ".260",
+      12,
+      7
+     ],
+     [
+      "Jimmy Paredes",
+      "3B",
+      ".270",
+      6,
+      6
+     ],
+     [
+      "Engel Beltré",
+      "CF",
+      ".250",
+      2,
+      5
+     ],
+     [
+      "Aneury Tavárez",
+      "LF",
+      ".260",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "GIG",
+    "n": "Gigantes del Cibao",
+    "b": [
+     [
+      "Johan Rojas",
+      "CF",
+      ".295",
+      1,
+      8
+     ],
+     [
+      "Leury García",
+      "2B",
+      ".270",
+      3,
+      7
+     ],
+     [
+      "Kelvin Gutiérrez",
+      "3B",
+      ".296",
+      2,
+      8
+     ],
+     [
+      "Carlos Peguero",
+      "LF",
+      ".288",
+      8,
+      9
+     ],
+     [
+      "Carlos Franco",
+      "DH",
+      ".296",
+      4,
+      8
+     ],
+     [
+      "Henry Urrutia",
+      "1B",
+      ".262",
+      1,
+      6
+     ],
+     [
+      "Noelvi Marte",
+      "SS",
+      ".227",
+      2,
+      7
+     ],
+     [
+      "José Siri",
+      "RF",
+      ".260",
+      1,
+      7
+     ],
+     [
+      "Deivy Grullón",
+      "C",
+      ".216",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Nabil Crismatt",
+      "2.65",
+      9
+     ],
+     [
+      "Emilio Vargas",
+      "2.10",
+      8
+     ],
+     [
+      "Wily Peralta",
+      "3.90",
+      7
+     ],
+     [
+      "Camilo Doval",
+      "3.00",
+      8
+     ],
+     [
+      "Joel César",
+      "3.40",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Hansel Alberto",
+      "SS",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Moises Sierra",
+      "RF",
+      ".260",
+      5,
+      6
+     ],
+     [
+      "Jeimer Candelario",
+      "3B",
+      ".260",
+      8,
+      7
+     ],
+     [
+      "Carlos Paulino",
+      "C",
+      ".240",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "EST",
+    "n": "Estrellas Orientales",
+    "b": [
+     [
+      "Magneuris Sierra",
+      "CF",
+      ".282",
+      0,
+      7
+     ],
+     [
+      "Robinson Canó",
+      "2B",
+      ".353",
+      1,
+      9
+     ],
+     [
+      "Eguy Rosario",
+      "3B",
+      ".336",
+      4,
+      9
+     ],
+     [
+      "Miguel Sanó",
+      "DH",
+      ".265",
+      5,
+      8
+     ],
+     [
+      "Raimel Tapia",
+      "LF",
+      ".276",
+      1,
+      7
+     ],
+     [
+      "José Barrero",
+      "SS",
+      ".227",
+      3,
+      7
+     ],
+     [
+      "Frank Schwindel",
+      "1B",
+      ".241",
+      0,
+      6
+     ],
+     [
+      "Ismael Munguia",
+      "RF",
+      ".289",
+      0,
+      7
+     ],
+     [
+      "Carlos Martínez",
+      "C",
+      ".268",
+      0,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Luis Moreno",
+      "1.83",
+      9
+     ],
+     [
+      "Neftalí Feliz",
+      "2.20",
+      8
+     ],
+     [
+      "Óscar de la Cruz",
+      "3.86",
+      7
+     ],
+     [
+      "Andy Otero",
+      "3.30",
+      6
+     ],
+     [
+      "Robinson Piña",
+      "3.60",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Fernando Tatis Jr.",
+      "RF",
+      ".280",
+      10,
+      9
+     ],
+     [
+      "Elehuris Montero",
+      "1B",
+      ".260",
+      6,
+      6
+     ],
+     [
+      "Webster Rivas",
+      "C",
+      ".250",
+      2,
+      5
+     ],
+     [
+      "Vidal Bruján",
+      "2B",
+      ".250",
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "TES",
+    "n": "Toros del Este",
+    "b": [
+     [
+      "Gustavo Núñez",
+      "SS",
+      ".201",
+      2,
+      6
+     ],
+     [
+      "Ronny Simón",
+      "2B",
+      ".227",
+      0,
+      6
+     ],
+     [
+      "Troy Johnston",
+      "1B",
+      ".252",
+      1,
+      7
+     ],
+     [
+      "Sandro Fabián",
+      "RF",
+      ".261",
+      5,
+      8
+     ],
+     [
+      "Luis Liberato",
+      "CF",
+      ".265",
+      3,
+      7
+     ],
+     [
+      "Bryan De La Cruz",
+      "LF",
+      ".286",
+      1,
+      8
+     ],
+     [
+      "Cristhian Adames",
+      "3B",
+      ".233",
+      1,
+      6
+     ],
+     [
+      "Pablo Reyes",
+      "DH",
+      ".258",
+      0,
+      6
+     ],
+     [
+      "Francisco Peña",
+      "C",
+      ".242",
+      2,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Esmil Rogers",
+      "3.04",
+      8
+     ],
+     [
+      "Fernando Abad",
+      "1.09",
+      9
+     ],
+     [
+      "Matt Dermody",
+      "3.05",
+      7
+     ],
+     [
+      "Frank Kilomé",
+      "3.00",
+      7
+     ],
+     [
+      "Paolo Espino",
+      "4.85",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Jordany Valdespín",
+      "2B",
+      ".270",
+      4,
+      6
+     ],
+     [
+      "Félix Pie",
+      "CF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Rubén Sosa",
+      "LF",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Marco Hernández",
+      "SS",
+      ".260",
+      2,
+      5
+     ]
+    ]
+   }
+  ],
+  "MEXLMB": [
+   {
+    "c": "MEX",
+    "n": "Diablos Rojos del México",
+    "b": [
+     [
+      "Carlos Sepúlveda",
+      "2B",
+      ".395",
+      2,
+      9
+     ],
+     [
+      "Robinson Canó",
+      "DH",
+      ".372",
+      14,
+      10
+     ],
+     [
+      "José Marmolejos",
+      "1B",
+      ".364",
+      19,
+      9
+     ],
+     [
+      "Julián Ornelas",
+      "LF",
+      ".339",
+      19,
+      9
+     ],
+     [
+      "Juan Carlos Gamboa",
+      "SS",
+      ".376",
+      10,
+      9
+     ],
+     [
+      "Aristides Aquino",
+      "RF",
+      ".277",
+      15,
+      7
+     ],
+     [
+      "José Rondón",
+      "3B",
+      ".297",
+      12,
+      7
+     ],
+     [
+      "Luis Liberato",
+      "CF",
+      ".305",
+      8,
+      7
+     ],
+     [
+      "Francisco Mejía",
+      "C",
+      ".285",
+      6,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Ricardo Pinto",
+      "4.10",
+      8
+     ],
+     [
+      "Brooks Hall",
+      "4.25",
+      8
+     ],
+     [
+      "Justin Courtney",
+      "4.35",
+      7
+     ],
+     [
+      "Tomohiro Anraku",
+      "3.20",
+      8
+     ],
+     [
+      "Gerardo Reyes",
+      "3.85",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Japhet Amador",
+      "1B",
+      ".300",
+      15,
+      8
+     ],
+     [
+      "Moisés Gutiérrez",
+      "3B",
+      ".290",
+      8,
+      7
+     ],
+     [
+      "Alex Flores",
+      "C",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Rio Ruiz",
+      "3B",
+      ".280",
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "MTY",
+    "n": "Sultanes de Monterrey",
+    "b": [
+     [
+      "Víctor Mendoza",
+      "1B",
+      ".325",
+      12,
+      8
+     ],
+     [
+      "Ramiro Peña",
+      "2B",
+      ".310",
+      5,
+      7
+     ],
+     [
+      "Esteban Quiroz",
+      "2B",
+      ".313",
+      11,
+      8
+     ],
+     [
+      "Josh Lester",
+      "1B",
+      ".295",
+      18,
+      8
+     ],
+     [
+      "Gustavo Núñez",
+      "SS",
+      ".290",
+      4,
+      6
+     ],
+     [
+      "Maikel Franco",
+      "3B",
+      ".285",
+      14,
+      7
+     ],
+     [
+      "Sócrates Brito",
+      "CF",
+      ".300",
+      9,
+      7
+     ],
+     [
+      "Harold Ramírez",
+      "RF",
+      ".315",
+      10,
+      8
+     ],
+     [
+      "Carlos Soto",
+      "C",
+      ".280",
+      7,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Manny Bañuelos",
+      "4.25",
+      8
+     ],
+     [
+      "Daniel Mengden",
+      "3.00",
+      9
+     ],
+     [
+      "Stephen Tarpley",
+      "3.80",
+      8
+     ],
+     [
+      "Chris Ellis",
+      "4.15",
+      7
+     ],
+     [
+      "Alexis Vera",
+      "3.60",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Roberto Valenzuela",
+      "3B",
+      ".280",
+      7,
+      6
+     ],
+     [
+      "Sebastián Elizalde",
+      "LF",
+      ".285",
+      5,
+      6
+     ],
+     [
+      "Christopher Escárrega",
+      "C",
+      ".255",
+      3,
+      5
+     ],
+     [
+      "José Cardona",
+      "CF",
+      ".280",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "MVA",
+    "n": "Acereros de Monclova",
+    "b": [
+     [
+      "Magneuris Sierra",
+      "CF",
+      ".348",
+      1,
+      7
+     ],
+     [
+      "José Chávez",
+      "3B",
+      ".373",
+      10,
+      9
+     ],
+     [
+      "Balbino Fuenmayor",
+      "1B",
+      ".313",
+      21,
+      9
+     ],
+     [
+      "Rodolfo Amador",
+      "2B",
+      ".324",
+      16,
+      8
+     ],
+     [
+      "José Peraza",
+      "SS",
+      ".351",
+      5,
+      8
+     ],
+     [
+      "Juan Mora",
+      "LF",
+      ".316",
+      6,
+      7
+     ],
+     [
+      "Addison Russell",
+      "SS",
+      ".304",
+      7,
+      7
+     ],
+     [
+      "Aldrem Corredor",
+      "DH",
+      ".243",
+      7,
+      6
+     ],
+     [
+      "Santiago Chávez",
+      "C",
+      ".275",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Wilmer Ríos",
+      "4.49",
+      9
+     ],
+     [
+      "Christian Young",
+      "4.98",
+      7
+     ],
+     [
+      "Jorge Tavárez",
+      "6.00",
+      6
+     ],
+     [
+      "Austin Warner",
+      "5.81",
+      6
+     ],
+     [
+      "R.J. Alaniz",
+      "4.05",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Noah Perio",
+      "2B",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Francisco Peguero",
+      "RF",
+      ".275",
+      6,
+      6
+     ],
+     [
+      "Édgar Robles",
+      "CF",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Héctor Hernández",
+      "C",
+      ".250",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TIJ",
+    "n": "Toros de Tijuana",
+    "b": [
+     [
+      "José Gaitán",
+      "CF",
+      ".383",
+      6,
+      9
+     ],
+     [
+      "Isaac Rodríguez",
+      "2B",
+      ".272",
+      3,
+      7
+     ],
+     [
+      "Hernán Pérez",
+      "3B",
+      ".312",
+      19,
+      9
+     ],
+     [
+      "Aderlin Rodríguez",
+      "1B",
+      ".326",
+      19,
+      10
+     ],
+     [
+      "Junior Lake",
+      "LF",
+      ".299",
+      16,
+      8
+     ],
+     [
+      "Jack Mayfield",
+      "SS",
+      ".301",
+      8,
+      7
+     ],
+     [
+      "Franchy Cordero",
+      "RF",
+      ".270",
+      11,
+      7
+     ],
+     [
+      "Rangel Ravelo",
+      "DH",
+      ".289",
+      4,
+      6
+     ],
+     [
+      "Tomás Telis",
+      "C",
+      ".279",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "David Reyes",
+      "3.98",
+      8
+     ],
+     [
+      "Daniel Martínez",
+      "1.94",
+      10
+     ],
+     [
+      "Adonis Medina",
+      "2.86",
+      9
+     ],
+     [
+      "Jorge Pérez",
+      "4.20",
+      7
+     ],
+     [
+      "Brett de Geus",
+      "3.40",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Félix Pérez",
+      "LF",
+      ".275",
+      12,
+      7
+     ],
+     [
+      "Efrén Navarro",
+      "1B",
+      ".285",
+      6,
+      6
+     ],
+     [
+      "Daniel Castro",
+      "SS",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Nick Williams",
+      "RF",
+      ".265",
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "YUC",
+    "n": "Leones de Yucatán",
+    "b": [
+     [
+      "Wynton Bernard",
+      "CF",
+      ".290",
+      6,
+      7
+     ],
+     [
+      "Yadir Drake",
+      "RF",
+      ".362",
+      20,
+      10
+     ],
+     [
+      "Art Charles",
+      "1B",
+      ".310",
+      24,
+      10
+     ],
+     [
+      "Yangervis Solarte",
+      "3B",
+      ".331",
+      24,
+      9
+     ],
+     [
+      "Diosbel Arias",
+      "2B",
+      ".285",
+      7,
+      6
+     ],
+     [
+      "Rubén Tejada",
+      "SS",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Norberto Obeso",
+      "LF",
+      ".295",
+      5,
+      6
+     ],
+     [
+      "Luis Juárez",
+      "DH",
+      ".300",
+      13,
+      7
+     ],
+     [
+      "Ramón Cabrera",
+      "C",
+      ".275",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "César Valdez",
+      "4.06",
+      8
+     ],
+     [
+      "Yoanner Negrín",
+      "4.44",
+      7
+     ],
+     [
+      "Odrisamer Despaigne",
+      "4.30",
+      7
+     ],
+     [
+      "Michael Feliz",
+      "3.70",
+      8
+     ],
+     [
+      "Jake Sánchez",
+      "3.50",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Alan López",
+      "SS",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Fabricio Macías",
+      "CF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Sebastián Valle",
+      "C",
+      ".260",
+      5,
+      5
+     ],
+     [
+      "Walter Ibarra",
+      "2B",
+      ".275",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TAB",
+    "n": "Olmecas de Tabasco",
+    "b": [
+     [
+      "Roel Santos",
+      "CF",
+      ".305",
+      2,
+      7
+     ],
+     [
+      "Jasson Atondo",
+      "3B",
+      ".305",
+      5,
+      7
+     ],
+     [
+      "Domingo Leyba",
+      "2B",
+      ".306",
+      11,
+      8
+     ],
+     [
+      "Luke Voit",
+      "1B",
+      ".295",
+      23,
+      9
+     ],
+     [
+      "Leobaldo Cabrera",
+      "LF",
+      ".287",
+      8,
+      7
+     ],
+     [
+      "Abraham Almonte",
+      "RF",
+      ".285",
+      9,
+      7
+     ],
+     [
+      "Seth Beer",
+      "DH",
+      ".290",
+      15,
+      8
+     ],
+     [
+      "Yunior Severino",
+      "SS",
+      ".280",
+      10,
+      7
+     ],
+     [
+      "Francisco Arcia",
+      "C",
+      ".270",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Tyler Danish",
+      "3.55",
+      8
+     ],
+     [
+      "Yoennis Yera",
+      "4.50",
+      7
+     ],
+     [
+      "Juan Pablo Oramas",
+      "4.40",
+      7
+     ],
+     [
+      "Ronnie Williams",
+      "2.65",
+      9
+     ],
+     [
+      "Fernando Salas",
+      "3.30",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Adeiny Hechavarria",
+      "SS",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Roy Morales",
+      "C",
+      ".265",
+      4,
+      5
+     ],
+     [
+      "Javier Salazar",
+      "1B",
+      ".270",
+      7,
+      6
+     ],
+     [
+      "Marco Chicuate",
+      "2B",
+      ".265",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "PUE",
+    "n": "Pericos de Puebla",
+    "b": [
+     [
+      "Samar Leyva",
+      "2B",
+      ".349",
+      6,
+      8
+     ],
+     [
+      "Cristhian Adames",
+      "SS",
+      ".354",
+      8,
+      9
+     ],
+     [
+      "Estamy Ureña",
+      "1B",
+      ".350",
+      14,
+      9
+     ],
+     [
+      "Danny Ortiz",
+      "RF",
+      ".315",
+      28,
+      10
+     ],
+     [
+      "Peter O'Brien",
+      "DH",
+      ".280",
+      18,
+      8
+     ],
+     [
+      "Miguel Guzmán",
+      "CF",
+      ".300",
+      7,
+      7
+     ],
+     [
+      "Juan Kirk",
+      "3B",
+      ".285",
+      9,
+      6
+     ],
+     [
+      "Ángel Camacho",
+      "LF",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Raudy Read",
+      "C",
+      ".275",
+      8,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Ángel Sánchez",
+      "4.50",
+      8
+     ],
+     [
+      "Vladimir Gutiérrez",
+      "5.06",
+      7
+     ],
+     [
+      "Fernando Lozano",
+      "4.84",
+      7
+     ],
+     [
+      "Antonio Santos",
+      "4.20",
+      8
+     ],
+     [
+      "Yoimer Camacho",
+      "4.60",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Gabriel Gutiérrez",
+      "C",
+      ".270",
+      4,
+      5
+     ],
+     [
+      "Troy Stokes Jr.",
+      "CF",
+      ".275",
+      6,
+      6
+     ],
+     [
+      "Chris Roberson",
+      "RF",
+      ".280",
+      5,
+      6
+     ],
+     [
+      "José Rosario",
+      "2B",
+      ".275",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "OAX",
+    "n": "Guerreros de Oaxaca",
+    "b": [
+     [
+      "Yonathan Daza",
+      "CF",
+      ".359",
+      5,
+      9
+     ],
+     [
+      "Alexi Amarista",
+      "LF",
+      ".376",
+      16,
+      10
+     ],
+     [
+      "Reynaldo Rodríguez",
+      "1B",
+      ".357",
+      11,
+      9
+     ],
+     [
+      "Yariel González",
+      "SS",
+      ".315",
+      12,
+      8
+     ],
+     [
+      "Ricardo Valenzuela",
+      "C",
+      ".330",
+      16,
+      9
+     ],
+     [
+      "José Carlos Ureña",
+      "RF",
+      ".306",
+      14,
+      8
+     ],
+     [
+      "Wilmer Difó",
+      "2B",
+      ".284",
+      2,
+      6
+     ],
+     [
+      "Abraham Almonte",
+      "DH",
+      ".285",
+      9,
+      7
+     ],
+     [
+      "Jorge Flores",
+      "3B",
+      ".280",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Reid Birlingmair",
+      "4.30",
+      8
+     ],
+     [
+      "Luis Fernando Miranda",
+      "5.02",
+      7
+     ],
+     [
+      "Alemao Hernández",
+      "5.14",
+      6
+     ],
+     [
+      "Kyle Barraclough",
+      "4.10",
+      7
+     ],
+     [
+      "Radhamés Liz",
+      "4.80",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Orlando Piña",
+      "C",
+      ".265",
+      4,
+      5
+     ],
+     [
+      "Daniel Mayora",
+      "3B",
+      ".285",
+      6,
+      6
+     ],
+     [
+      "Yusniel Díaz",
+      "RF",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Édgar Zazueta",
+      "SS",
+      ".270",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TQR",
+    "n": "Tigres de Quintana Roo",
+    "b": [
+     [
+      "Melvin Mercedes",
+      "CF",
+      ".290",
+      3,
+      7
+     ],
+     [
+      "Gaige Howard",
+      "RF",
+      ".300",
+      8,
+      7
+     ],
+     [
+      "Willie Calhoun",
+      "LF",
+      ".295",
+      15,
+      8
+     ],
+     [
+      "Gabriel Cancel",
+      "2B",
+      ".300",
+      18,
+      8
+     ],
+     [
+      "Jacob Teter",
+      "1B",
+      ".285",
+      16,
+      7
+     ],
+     [
+      "Agustín Murillo",
+      "3B",
+      ".310",
+      8,
+      7
+     ],
+     [
+      "Leonardo Reginatto",
+      "DH",
+      ".300",
+      10,
+      7
+     ],
+     [
+      "Cornelius Randolph",
+      "OF",
+      ".280",
+      7,
+      6
+     ],
+     [
+      "Alexis Wilson",
+      "C",
+      ".270",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Carl Edwards Jr.",
+      "3.38",
+      9
+     ],
+     [
+      "Darel Torres",
+      "4.60",
+      7
+     ],
+     [
+      "Ronnie Williams",
+      "4.20",
+      7
+     ],
+     [
+      "Cameron Gann",
+      "4.40",
+      7
+     ],
+     [
+      "Henry Henry",
+      "3.90",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Manny Rodríguez",
+      "SS",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Ángel Erro",
+      "3B",
+      ".275",
+      4,
+      6
+     ],
+     [
+      "Luis Mauricio Suárez",
+      "C",
+      ".250",
+      2,
+      4
+     ],
+     [
+      "Ademar Rifaela",
+      "CF",
+      ".260",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CMP",
+    "n": "Piratas de Campeche",
+    "b": [
+     [
+      "Connor Hollis",
+      "2B",
+      ".366",
+      4,
+      9
+     ],
+     [
+      "Hanser Alberto",
+      "3B",
+      ".310",
+      8,
+      7
+     ],
+     [
+      "Chris Carter",
+      "1B",
+      ".270",
+      21,
+      9
+     ],
+     [
+      "Fernando Pérez",
+      "DH",
+      ".295",
+      14,
+      7
+     ],
+     [
+      "Brett Auerbach",
+      "LF",
+      ".285",
+      9,
+      7
+     ],
+     [
+      "Delino DeShields Jr.",
+      "CF",
+      ".290",
+      4,
+      7
+     ],
+     [
+      "Jesús Fabela",
+      "SS",
+      ".285",
+      3,
+      6
+     ],
+     [
+      "Edwin García",
+      "RF",
+      ".280",
+      6,
+      6
+     ],
+     [
+      "Francisco Peña",
+      "C",
+      ".265",
+      6,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Miller Hogan",
+      "4.33",
+      8
+     ],
+     [
+      "Tyler Thomas",
+      "4.20",
+      8
+     ],
+     [
+      "Domingo Acevedo",
+      "4.76",
+      7
+     ],
+     [
+      "Dan Kubiuk",
+      "3.20",
+      8
+     ],
+     [
+      "Jake Thompson",
+      "4.50",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Henry Rodríguez",
+      "2B",
+      ".275",
+      5,
+      6
+     ],
+     [
+      "Carlos Castro",
+      "1B",
+      ".270",
+      9,
+      6
+     ],
+     [
+      "Luis Terrero",
+      "LF",
+      ".265",
+      6,
+      5
+     ],
+     [
+      "José Félix",
+      "C",
+      ".255",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "AGS",
+    "n": "Rieleros de Aguascalientes",
+    "b": [
+     [
+      "Alberto Rodríguez",
+      "CF",
+      ".315",
+      9,
+      8
+     ],
+     [
+      "Andretty Cordero",
+      "1B",
+      ".368",
+      22,
+      10
+     ],
+     [
+      "Ángel Reyes",
+      "RF",
+      ".336",
+      31,
+      10
+     ],
+     [
+      "Carlos Pérez",
+      "C",
+      ".357",
+      18,
+      9
+     ],
+     [
+      "Orlando Martínez",
+      "LF",
+      ".364",
+      16,
+      9
+     ],
+     [
+      "Wilfredo Tovar",
+      "2B",
+      ".371",
+      8,
+      9
+     ],
+     [
+      "Kelvin Meleán",
+      "SS",
+      ".307",
+      4,
+      7
+     ],
+     [
+      "Maikel Serrano",
+      "DH",
+      ".300",
+      12,
+      7
+     ],
+     [
+      "Amílcar Gómez",
+      "3B",
+      ".305",
+      8,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Deylen Miley",
+      "4.40",
+      8
+     ],
+     [
+      "Edgar Osuna",
+      "4.80",
+      7
+     ],
+     [
+      "Wendolyn Bautista",
+      "4.90",
+      6
+     ],
+     [
+      "Cam Robinson",
+      "3.80",
+      7
+     ],
+     [
+      "Oscar de la Cruz",
+      "5.00",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Marc Flores",
+      "1B",
+      ".285",
+      12,
+      7
+     ],
+     [
+      "Edgar Michelangeli",
+      "C",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Francisco Córdoba",
+      "3B",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Wendell Rijo",
+      "2B",
+      ".270",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "SAL",
+    "n": "Saraperos de Saltillo",
+    "b": [
+     [
+      "Brandon Villarreal",
+      "CF",
+      ".373",
+      7,
+      9
+     ],
+     [
+      "Fernando Villegas",
+      "RF",
+      ".328",
+      12,
+      8
+     ],
+     [
+      "Alejandro Mejía",
+      "1B",
+      ".320",
+      24,
+      9
+     ],
+     [
+      "Henry Urrutia",
+      "DH",
+      ".315",
+      16,
+      8
+     ],
+     [
+      "J.P. Martínez",
+      "LF",
+      ".300",
+      8,
+      7
+     ],
+     [
+      "Oswaldo Arcia",
+      "OF",
+      ".270",
+      14,
+      7
+     ],
+     [
+      "Missael Rivera",
+      "2B",
+      ".295",
+      5,
+      6
+     ],
+     [
+      "Drew Stankiewicz",
+      "SS",
+      ".285",
+      6,
+      6
+     ],
+     [
+      "Fernando Flores",
+      "C",
+      ".275",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Kurt Heyer",
+      "4.10",
+      8
+     ],
+     [
+      "Zach Mort",
+      "5.11",
+      6
+     ],
+     [
+      "Wilmer Font",
+      "4.60",
+      7
+     ],
+     [
+      "Mario Meza",
+      "4.30",
+      7
+     ],
+     [
+      "Jake Sánchez",
+      "3.50",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Rainel Rosario",
+      "RF",
+      ".275",
+      7,
+      6
+     ],
+     [
+      "José Vargas",
+      "3B",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Juan Carlos García",
+      "SS",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Alexis Wilson",
+      "C",
+      ".255",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "LAG",
+    "n": "Algodoneros de Unión Laguna",
+    "b": [
+     [
+      "Julián Escobedo",
+      "CF",
+      ".300",
+      4,
+      7
+     ],
+     [
+      "Albert Lara",
+      "3B",
+      ".297",
+      7,
+      7
+     ],
+     [
+      "Nicholas Torres",
+      "RF",
+      ".347",
+      27,
+      10
+     ],
+     [
+      "Jonathan Schoop",
+      "2B",
+      ".280",
+      15,
+      8
+     ],
+     [
+      "Isan Díaz",
+      "DH",
+      ".267",
+      13,
+      7
+     ],
+     [
+      "Didi Gregorius",
+      "SS",
+      ".288",
+      2,
+      6
+     ],
+     [
+      "Jonathan Villar",
+      "LF",
+      ".258",
+      4,
+      6
+     ],
+     [
+      "Adrián Tovalín",
+      "1B",
+      ".285",
+      8,
+      6
+     ],
+     [
+      "Dean Nevárez",
+      "C",
+      ".270",
+      6,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Travis Lakins Sr.",
+      "4.72",
+      8
+     ],
+     [
+      "Aldo Montes",
+      "4.92",
+      7
+     ],
+     [
+      "Jaime Barría",
+      "4.50",
+      7
+     ],
+     [
+      "Fernando Abad",
+      "3.90",
+      7
+     ],
+     [
+      "Thomas McIlraith",
+      "4.00",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Wuilmer Becerra",
+      "RF",
+      ".270",
+      6,
+      6
+     ],
+     [
+      "Aaron Altherr",
+      "LF",
+      ".265",
+      7,
+      6
+     ],
+     [
+      "Diego Madero",
+      "2B",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Alejandro Flores",
+      "C",
+      ".260",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CHI",
+    "n": "Dorados de Chihuahua",
+    "b": [
+     [
+      "Matt Bottcher",
+      "CF",
+      ".300",
+      7,
+      7
+     ],
+     [
+      "Leobaldo Piña",
+      "3B",
+      ".330",
+      13,
+      9
+     ],
+     [
+      "Alejandro Mejía",
+      "1B",
+      ".320",
+      24,
+      9
+     ],
+     [
+      "Jesse Castillo",
+      "DH",
+      ".310",
+      15,
+      8
+     ],
+     [
+      "Andrelton Simmons",
+      "SS",
+      ".295",
+      5,
+      7
+     ],
+     [
+      "Carlos Muñoz",
+      "2B",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Seuly Matías",
+      "RF",
+      ".260",
+      12,
+      6
+     ],
+     [
+      "Oziel Flores",
+      "LF",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Hansen López",
+      "C",
+      ".275",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Caleb Smith",
+      "4.80",
+      7
+     ],
+     [
+      "Devin Smeltzer",
+      "5.19",
+      6
+     ],
+     [
+      "Christian Torres",
+      "4.60",
+      7
+     ],
+     [
+      "Gabriel Ponce",
+      "4.90",
+      6
+     ],
+     [
+      "Wily Peralta",
+      "5.10",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Emmanuel Ávila",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Omar Mendoza",
+      "1B",
+      ".275",
+      6,
+      6
+     ],
+     [
+      "Luis Carlos Martínez",
+      "CF",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Juan Carlos Negrete",
+      "RF",
+      ".260",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TEC",
+    "n": "Tecolotes de los Dos Laredos",
+    "b": [
+     [
+      "Harold Ramírez",
+      "DH",
+      ".359",
+      9,
+      9
+     ],
+     [
+      "Ali Castillo",
+      "2B",
+      ".295",
+      5,
+      7
+     ],
+     [
+      "Yadiel Hernández",
+      "LF",
+      ".340",
+      26,
+      10
+     ],
+     [
+      "Cade Gotta",
+      "CF",
+      ".300",
+      8,
+      7
+     ],
+     [
+      "Danry Vásquez",
+      "RF",
+      ".240",
+      8,
+      6
+     ],
+     [
+      "Ryan Aguilar",
+      "1B",
+      ".285",
+      10,
+      6
+     ],
+     [
+      "Matt McDermott",
+      "SS",
+      ".290",
+      6,
+      7
+     ],
+     [
+      "Francisco Córdoba",
+      "3B",
+      ".310",
+      6,
+      7
+     ],
+     [
+      "Francisco Arcia",
+      "C",
+      ".275",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Daniel Mengden",
+      "4.00",
+      8
+     ],
+     [
+      "Junior Guerra",
+      "4.53",
+      7
+     ],
+     [
+      "Nate Antone",
+      "4.40",
+      7
+     ],
+     [
+      "Cory Abbott",
+      "4.60",
+      7
+     ],
+     [
+      "Jason Bilous",
+      "4.80",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Kennys Vargas",
+      "1B",
+      ".265",
+      10,
+      6
+     ],
+     [
+      "Luis Sardiñas",
+      "2B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "César Prieto",
+      "3B",
+      ".275",
+      2,
+      5
+     ],
+     [
+      "Alonzo Harris",
+      "CF",
+      ".280",
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "DUR",
+    "n": "Caliente de Durango",
+    "b": [
+     [
+      "José Gaitán",
+      "CF",
+      ".383",
+      6,
+      9
+     ],
+     [
+      "César Hernández",
+      "2B",
+      ".310",
+      5,
+      7
+     ],
+     [
+      "David Hensley",
+      "3B",
+      ".300",
+      14,
+      8
+     ],
+     [
+      "Oswaldo Arcia",
+      "LF",
+      ".270",
+      14,
+      7
+     ],
+     [
+      "Armando Álvarez",
+      "1B",
+      ".290",
+      12,
+      7
+     ],
+     [
+      "Jorge García",
+      "RF",
+      ".295",
+      8,
+      6
+     ],
+     [
+      "Víctor Márquez",
+      "SS",
+      ".285",
+      4,
+      6
+     ],
+     [
+      "Alejandro Rivera",
+      "DH",
+      ".290",
+      9,
+      6
+     ],
+     [
+      "Webster Rivas",
+      "C",
+      ".280",
+      7,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Odrisamer Despaigne",
+      "4.30",
+      7
+     ],
+     [
+      "Félix Doubront",
+      "4.80",
+      6
+     ],
+     [
+      "Tanner Tully",
+      "4.60",
+      6
+     ],
+     [
+      "José De León",
+      "4.50",
+      7
+     ],
+     [
+      "Héctor Pérez",
+      "3.60",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Xorge Carrillo",
+      "C",
+      ".270",
+      4,
+      5
+     ],
+     [
+      "Héctor Guevara",
+      "2B",
+      ".275",
+      3,
+      5
+     ],
+     [
+      "Jesús Arredondo",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Luis Cruz",
+      "3B",
+      ".270",
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "LEO",
+    "n": "Bravos de León",
+    "b": [
+     [
+      "Esteban Quiroz",
+      "2B",
+      ".313",
+      11,
+      8
+     ],
+     [
+      "Jermaine Palacios",
+      "SS",
+      ".300",
+      9,
+      7
+     ],
+     [
+      "Gabriel Cancel",
+      "3B",
+      ".326",
+      31,
+      10
+     ],
+     [
+      "Jimmy Kerrigan",
+      "LF",
+      ".300",
+      25,
+      9
+     ],
+     [
+      "Sandber Pimentel",
+      "1B",
+      ".290",
+      21,
+      9
+     ],
+     [
+      "Danny Ortiz",
+      "RF",
+      ".315",
+      20,
+      9
+     ],
+     [
+      "Henry Urrutia",
+      "DH",
+      ".315",
+      16,
+      8
+     ],
+     [
+      "Marco Jaime",
+      "CF",
+      ".290",
+      5,
+      6
+     ],
+     [
+      "Fernando Flores",
+      "C",
+      ".275",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Faustino Carrera",
+      "4.50",
+      7
+     ],
+     [
+      "Josimar Cousín",
+      "4.70",
+      6
+     ],
+     [
+      "Adam Wolf",
+      "4.60",
+      6
+     ],
+     [
+      "Pedro García",
+      "3.40",
+      8
+     ],
+     [
+      "Carlos Morales",
+      "3.90",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Dairon Blanco",
+      "LF",
+      ".280",
+      5,
+      6
+     ],
+     [
+      "Juan Carlos Linares",
+      "RF",
+      ".275",
+      6,
+      6
+     ],
+     [
+      "José Manuel Rodríguez",
+      "2B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Marco Guzmán",
+      "SS",
+      ".265",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "QRO",
+    "n": "Conspiradores de Querétaro",
+    "b": [
+     [
+      "Alen Hanson",
+      "2B",
+      ".355",
+      10,
+      9
+     ],
+     [
+      "Yurisbel Gracial",
+      "3B",
+      ".348",
+      24,
+      10
+     ],
+     [
+      "Leonys Martín",
+      "CF",
+      ".320",
+      29,
+      10
+     ],
+     [
+      "Yangervis Solarte",
+      "DH",
+      ".331",
+      24,
+      9
+     ],
+     [
+      "Henry Urrutia",
+      "1B",
+      ".315",
+      16,
+      8
+     ],
+     [
+      "Eric Filia",
+      "LF",
+      ".330",
+      7,
+      8
+     ],
+     [
+      "Edwin Espinal",
+      "1B",
+      ".300",
+      12,
+      7
+     ],
+     [
+      "Kelvin Gutiérrez",
+      "SS",
+      ".348",
+      8,
+      8
+     ],
+     [
+      "Yosmany Guerra",
+      "RF",
+      ".333",
+      9,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Reymin Guduán",
+      "4.20",
+      8
+     ],
+     [
+      "Paolo Espino",
+      "4.80",
+      6
+     ],
+     [
+      "Adrián Gusman",
+      "5.00",
+      6
+     ],
+     [
+      "Michel Báez",
+      "4.60",
+      6
+     ],
+     [
+      "Arnaldo Hernández",
+      "3.70",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Carlos Mendívil",
+      "C",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "José Manuel Orozco",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Drew Lugbauer",
+      "DH",
+      ".265",
+      14,
+      7
+     ],
+     [
+      "Rusney Castillo",
+      "LF",
+      ".270",
+      6,
+      6
+     ],
+     [
+      "Luis Sardiñas",
+      "2B",
+      ".275",
+      3,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "VER",
+    "n": "El Águila de Veracruz",
+    "b": [
+     [
+      "Herlis Rodríguez",
+      "CF",
+      ".340",
+      10,
+      8
+     ],
+     [
+      "José Arellano",
+      "2B",
+      ".330",
+      4,
+      7
+     ],
+     [
+      "Sócrates Brito",
+      "RF",
+      ".320",
+      12,
+      8
+     ],
+     [
+      "Nomar Mazara",
+      "DH",
+      ".300",
+      15,
+      8
+     ],
+     [
+      "Yangervis Solarte",
+      "3B",
+      ".331",
+      24,
+      9
+     ],
+     [
+      "Breyvic Valera",
+      "SS",
+      ".320",
+      8,
+      7
+     ],
+     [
+      "Roberto Valenzuela",
+      "1B",
+      ".300",
+      11,
+      7
+     ],
+     [
+      "Carlos Santiago",
+      "LF",
+      ".290",
+      6,
+      6
+     ],
+     [
+      "Luis Uriarte",
+      "C",
+      ".270",
+      5,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Dinelson Lamet",
+      "5.01",
+      7
+     ],
+     [
+      "David Reyes",
+      "4.20",
+      7
+     ],
+     [
+      "Esmil Rogers",
+      "4.50",
+      7
+     ],
+     [
+      "Sammy Peralta",
+      "4.00",
+      7
+     ],
+     [
+      "Jake Sánchez",
+      "3.50",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro Ortiz",
+      "SS",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Juan Uriarte",
+      "C",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Alejandro Rivero",
+      "LF",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "José Juan Aguilar",
+      "RF",
+      ".280",
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "CHR",
+    "n": "Charros de Jalisco",
+    "b": [
+     [
+      "Allen Córdoba",
+      "CF",
+      ".395",
+      2,
+      9
+     ],
+     [
+      "Michael Wielansky",
+      "2B",
+      ".365",
+      3,
+      9
+     ],
+     [
+      "Johneshwy Fargas",
+      "RF",
+      ".339",
+      14,
+      9
+     ],
+     [
+      "Kyle Garlick",
+      "LF",
+      ".297",
+      18,
+      9
+     ],
+     [
+      "Vimael Machín",
+      "3B",
+      ".401",
+      12,
+      10
+     ],
+     [
+      "Mateo Gil",
+      "1B",
+      ".292",
+      9,
+      7
+     ],
+     [
+      "Dwight Smith Jr.",
+      "DH",
+      ".273",
+      10,
+      7
+     ],
+     [
+      "Billy Hamilton",
+      "OF",
+      ".280",
+      3,
+      7
+     ],
+     [
+      "Donny Sands",
+      "C",
+      ".285",
+      7,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Zac Grotz",
+      "2.91",
+      9
+     ],
+     [
+      "Eduardo Vera",
+      "4.30",
+      8
+     ],
+     [
+      "Luis Iván Rodríguez",
+      "4.50",
+      7
+     ],
+     [
+      "Luis Armando Payán",
+      "4.60",
+      7
+     ],
+     [
+      "Josh Green",
+      "3.80",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro González",
+      "LF",
+      ".275",
+      4,
+      6
+     ],
+     [
+      "José Miguel Torres",
+      "3B",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Alejandro de la Rosa",
+      "CF",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Bryan Lizárraga",
+      "SS",
+      ".260",
+      1,
+      4
+     ]
+    ]
+   }
+  ],
+  "MEXLMP": [
+   {
+    "c": "CUL",
+    "n": "Tomateros de Culiacán",
+    "b": [
+     [
+      "Rudy Martin",
+      "CF",
+      ".229",
+      4,
+      6
+     ],
+     [
+      "Esteban Quiroz",
+      "2B",
+      ".263",
+      12,
+      9
+     ],
+     [
+      "Joey Meneses",
+      "1B",
+      ".320",
+      10,
+      10
+     ],
+     [
+      "Dwight Smith Jr.",
+      "LF",
+      ".301",
+      6,
+      9
+     ],
+     [
+      "Cristian Santana",
+      "DH",
+      ".284",
+      8,
+      8
+     ],
+     [
+      "Andrés Alvarez",
+      "3B",
+      ".290",
+      7,
+      8
+     ],
+     [
+      "Efrén Navarro",
+      "RF",
+      ".309",
+      2,
+      7
+     ],
+     [
+      "Poncho Ruiz",
+      "C",
+      ".314",
+      1,
+      7
+     ],
+     [
+      "Luis Verdugo",
+      "SS",
+      ".269",
+      3,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Manny Barreda",
+      "2.85",
+      9
+     ],
+     [
+      "Víctor Castañeda",
+      "3.10",
+      8
+     ],
+     [
+      "Stephen Nogosek",
+      "2.40",
+      9
+     ],
+     [
+      "Efraín Contreras",
+      "3.34",
+      7
+     ],
+     [
+      "José Bravo",
+      "3.55",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Román Alí Solís",
+      "C",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Ildefonso Ruiz",
+      "C",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Ramón Ríos",
+      "2B",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Jon Singleton",
+      "1B",
+      ".250",
+      10,
+      7
+     ],
+     [
+      "Orlando Martínez",
+      "LF",
+      ".275",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "HER",
+    "n": "Naranjeros de Hermosillo",
+    "b": [
+     [
+      "José Cardona",
+      "CF",
+      ".325",
+      4,
+      9
+     ],
+     [
+      "Jasson Atondo",
+      "2B",
+      ".355",
+      0,
+      10
+     ],
+     [
+      "Luis González",
+      "RF",
+      ".333",
+      3,
+      8
+     ],
+     [
+      "Patrick Wisdom",
+      "3B",
+      ".250",
+      3,
+      7
+     ],
+     [
+      "Alfonso Rivas III",
+      "1B",
+      ".204",
+      3,
+      6
+     ],
+     [
+      "Agustín Murillo",
+      "DH",
+      ".265",
+      3,
+      7
+     ],
+     [
+      "Irving López",
+      "SS",
+      ".259",
+      4,
+      7
+     ],
+     [
+      "Reivaj García",
+      "LF",
+      ".313",
+      1,
+      8
+     ],
+     [
+      "César Salazar",
+      "C",
+      ".241",
+      0,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Robert Stock",
+      "1.60",
+      10
+     ],
+     [
+      "José Samayoa",
+      "2.60",
+      9
+     ],
+     [
+      "Wilmer Ríos",
+      "3.45",
+      7
+     ],
+     [
+      "Curtis Taylor",
+      "3.20",
+      8
+     ],
+     [
+      "Juan Pablo Oramas",
+      "3.80",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro Mejía",
+      "1B",
+      ".285",
+      10,
+      7
+     ],
+     [
+      "Darick Hall",
+      "1B",
+      ".250",
+      12,
+      7
+     ],
+     [
+      "Willie Calhoun",
+      "LF",
+      ".265",
+      10,
+      7
+     ],
+     [
+      "Harold Ramírez",
+      "RF",
+      ".290",
+      8,
+      7
+     ],
+     [
+      "Mark Payton",
+      "CF",
+      ".260",
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "JAL",
+    "n": "Charros de Jalisco",
+    "b": [
+     [
+      "Billy Hamilton",
+      "CF",
+      ".246",
+      3,
+      8
+     ],
+     [
+      "Michael Wielansky",
+      "2B",
+      ".329",
+      4,
+      10
+     ],
+     [
+      "Tirso Ornelas",
+      "RF",
+      ".289",
+      7,
+      9
+     ],
+     [
+      "Reynaldo Rodríguez",
+      "1B",
+      ".260",
+      7,
+      8
+     ],
+     [
+      "Jack Mayfield",
+      "3B",
+      ".311",
+      4,
+      8
+     ],
+     [
+      "Julián Ornelas",
+      "LF",
+      ".238",
+      7,
+      7
+     ],
+     [
+      "Mateo Gil",
+      "SS",
+      ".312",
+      4,
+      8
+     ],
+     [
+      "Japhet Amador",
+      "DH",
+      ".231",
+      2,
+      6
+     ],
+     [
+      "Carlos Mendívil",
+      "C",
+      ".314",
+      3,
+      8
+     ]
+    ],
+    "p": [
+     [
+      "Manny Bañuelos",
+      "3.30",
+      8
+     ],
+     [
+      "Luis Payán",
+      "3.55",
+      7
+     ],
+     [
+      "Trevor Clifton",
+      "3.15",
+      8
+     ],
+     [
+      "Jesús Cruz",
+      "2.90",
+      8
+     ],
+     [
+      "David Gutiérrez",
+      "3.40",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "José Manuel Rodríguez",
+      "2B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Marco Guzmán",
+      "SS",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Arturo Rodríguez",
+      "C",
+      ".260",
+      4,
+      5
+     ],
+     [
+      "Daniel Castro",
+      "2B",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Bligh Madris",
+      "RF",
+      ".255",
+      8,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "OBR",
+    "n": "Yaquis de Obregón",
+    "b": [
+     [
+      "Allen Córdoba",
+      "CF",
+      ".292",
+      3,
+      8
+     ],
+     [
+      "Jonathan Aranda",
+      "1B",
+      ".309",
+      6,
+      10
+     ],
+     [
+      "Víctor Mendoza",
+      "DH",
+      ".322",
+      6,
+      9
+     ],
+     [
+      "Anthony García",
+      "RF",
+      ".303",
+      2,
+      8
+     ],
+     [
+      "Juan Carlos Gamboa",
+      "2B",
+      ".250",
+      4,
+      7
+     ],
+     [
+      "Roberto Valenzuela",
+      "3B",
+      ".249",
+      1,
+      7
+     ],
+     [
+      "Fernando Villegas",
+      "LF",
+      ".224",
+      3,
+      6
+     ],
+     [
+      "Kevin Villavicencio",
+      "SS",
+      ".215",
+      0,
+      6
+     ],
+     [
+      "Santiago Chávez",
+      "C",
+      ".180",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Odrisamer Despaigne",
+      "2.95",
+      9
+     ],
+     [
+      "Luis Cessa",
+      "3.25",
+      8
+     ],
+     [
+      "Carl Edwards Jr.",
+      "3.60",
+      7
+     ],
+     [
+      "Yuhi Sako",
+      "3.85",
+      6
+     ],
+     [
+      "Juan Robles",
+      "3.70",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Billy Cook",
+      "CF",
+      ".260",
+      6,
+      6
+     ],
+     [
+      "Andrew Navigato",
+      "SS",
+      ".265",
+      5,
+      6
+     ],
+     [
+      "Kouki Kajiwara",
+      "RF",
+      ".250",
+      2,
+      5
+     ],
+     [
+      "Alexander Huerta",
+      "C",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Alejandro Rivero",
+      "LF",
+      ".275",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "MOC",
+    "n": "Cañeros de Los Mochis",
+    "b": [
+     [
+      "Isaac Rodríguez",
+      "2B",
+      ".280",
+      1,
+      8
+     ],
+     [
+      "Eric Filia",
+      "LF",
+      ".329",
+      8,
+      10
+     ],
+     [
+      "Yasmany Tomás",
+      "DH",
+      ".222",
+      13,
+      9
+     ],
+     [
+      "Justin Dean",
+      "CF",
+      ".242",
+      7,
+      7
+     ],
+     [
+      "Rodolfo Amador",
+      "3B",
+      ".272",
+      5,
+      8
+     ],
+     [
+      "Roel Santos",
+      "RF",
+      ".252",
+      3,
+      7
+     ],
+     [
+      "Kyle Martin",
+      "1B",
+      ".153",
+      6,
+      6
+     ],
+     [
+      "Marco Jaime",
+      "SS",
+      ".270",
+      0,
+      7
+     ],
+     [
+      "Jesús Espinoza",
+      "C",
+      ".239",
+      2,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Darel Torres",
+      "2.40",
+      9
+     ],
+     [
+      "Omar Araujo",
+      "3.30",
+      7
+     ],
+     [
+      "Ronald Bolaños",
+      "3.55",
+      7
+     ],
+     [
+      "Luis Fernando Miranda",
+      "3.90",
+      6
+     ],
+     [
+      "Erubiel Armenta",
+      "3.65",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro Flores",
+      "C",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "José Juan Aguilar",
+      "RF",
+      ".280",
+      5,
+      6
+     ],
+     [
+      "Carlos Soto",
+      "C",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Dayson Croes",
+      "2B",
+      ".285",
+      3,
+      6
+     ],
+     [
+      "Leonys Martín",
+      "CF",
+      ".270",
+      6,
+      7
+     ]
+    ]
+   },
+   {
+    "c": "MAZ",
+    "n": "Venados de Mazatlán",
+    "b": [
+     [
+      "Randy Romero",
+      "CF",
+      ".263",
+      1,
+      7
+     ],
+     [
+      "Fabricio Macías",
+      "LF",
+      ".289",
+      1,
+      8
+     ],
+     [
+      "Phil Ervin",
+      "RF",
+      ".283",
+      3,
+      8
+     ],
+     [
+      "Ramiro Peña",
+      "2B",
+      ".271",
+      2,
+      7
+     ],
+     [
+      "Dilson Herrera",
+      "3B",
+      ".261",
+      1,
+      7
+     ],
+     [
+      "Carlos Castro",
+      "1B",
+      ".258",
+      1,
+      6
+     ],
+     [
+      "Niko Vásquez",
+      "DH",
+      ".194",
+      2,
+      6
+     ],
+     [
+      "Brayan Quintero",
+      "SS",
+      ".270",
+      1,
+      7
+     ],
+     [
+      "Juan Kirk",
+      "C",
+      ".245",
+      1,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Javier Solano",
+      "3.15",
+      8
+     ],
+     [
+      "Raúl Carrillo",
+      "3.60",
+      7
+     ],
+     [
+      "Nolan Kingham",
+      "3.80",
+      7
+     ],
+     [
+      "Luis Escobar",
+      "3.45",
+      7
+     ],
+     [
+      "Elkin Alcalá",
+      "3.05",
+      8
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro Ortiz",
+      "2B",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "José Alonso Gaitán",
+      "LF",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Leo Germán",
+      "RF",
+      ".260",
+      4,
+      5
+     ],
+     [
+      "Carlos Muñoz",
+      "1B",
+      ".275",
+      8,
+      6
+     ],
+     [
+      "Christopher Escárrega",
+      "C",
+      ".255",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "MXL",
+    "n": "Águilas de Mexicali",
+    "b": [
+     [
+      "Wynton Bernard",
+      "CF",
+      ".234",
+      3,
+      7
+     ],
+     [
+      "Norberto Obeso",
+      "LF",
+      ".281",
+      1,
+      8
+     ],
+     [
+      "Phillip Evans",
+      "3B",
+      ".311",
+      2,
+      8
+     ],
+     [
+      "Moisés Gutiérrez",
+      "2B",
+      ".261",
+      6,
+      8
+     ],
+     [
+      "Alex Mejía",
+      "SS",
+      ".281",
+      2,
+      8
+     ],
+     [
+      "Kennys Vargas",
+      "DH",
+      ".208",
+      3,
+      6
+     ],
+     [
+      "Leonardo Heras",
+      "RF",
+      ".236",
+      3,
+      7
+     ],
+     [
+      "Javier Salazar",
+      "1B",
+      ".233",
+      3,
+      6
+     ],
+     [
+      "Julián León",
+      "C",
+      ".205",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "David Reyes",
+      "2.90",
+      9
+     ],
+     [
+      "Adrián Martínez",
+      "3.35",
+      8
+     ],
+     [
+      "Fernando Lozano",
+      "3.45",
+      7
+     ],
+     [
+      "Eduardo Vera",
+      "3.75",
+      7
+     ],
+     [
+      "Jake Sánchez",
+      "2.55",
+      9
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro González",
+      "LF",
+      ".275",
+      4,
+      6
+     ],
+     [
+      "José Manuel Orozco",
+      "SS",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Luis Santos",
+      "2B",
+      ".270",
+      3,
+      5
+     ],
+     [
+      "Yadiel Hernández",
+      "RF",
+      ".285",
+      8,
+      7
+     ],
+     [
+      "Clay Dungan",
+      "SS",
+      ".275",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "NAV",
+    "n": "Mayos de Navojoa",
+    "b": [
+     [
+      "Matt McDermott",
+      "SS",
+      ".258",
+      2,
+      8
+     ],
+     [
+      "Joe Stewart",
+      "RF",
+      ".311",
+      1,
+      8
+     ],
+     [
+      "Bobby Bradley",
+      "1B",
+      ".202",
+      9,
+      8
+     ],
+     [
+      "Luis Juárez",
+      "DH",
+      ".227",
+      5,
+      7
+     ],
+     [
+      "Missael Rivera",
+      "LF",
+      ".245",
+      4,
+      7
+     ],
+     [
+      "Miguel Guzmán",
+      "CF",
+      ".273",
+      1,
+      7
+     ],
+     [
+      "Luis Cruz",
+      "3B",
+      ".250",
+      1,
+      6
+     ],
+     [
+      "Marco Chicuate",
+      "2B",
+      ".243",
+      2,
+      6
+     ],
+     [
+      "Juan Uriarte",
+      "C",
+      ".155",
+      2,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Carlos Tavera",
+      "2.10",
+      9
+     ],
+     [
+      "Caleb Smith",
+      "3.50",
+      7
+     ],
+     [
+      "Zach Matson",
+      "3.30",
+      7
+     ],
+     [
+      "Elián Leyva",
+      "3.95",
+      6
+     ],
+     [
+      "Luis Romero",
+      "4.10",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Alejandro de la Rosa",
+      "CF",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "José Vargas",
+      "3B",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "River Town",
+      "RF",
+      ".280",
+      4,
+      6
+     ],
+     [
+      "Nick Senzel",
+      "3B",
+      ".260",
+      6,
+      6
+     ],
+     [
+      "Ramón Mendoza",
+      "2B",
+      ".265",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "GUA",
+    "n": "Algodoneros de Guasave",
+    "b": [
+     [
+      "Drew Avans",
+      "CF",
+      ".280",
+      0,
+      8
+     ],
+     [
+      "Jorge Flores",
+      "SS",
+      ".281",
+      2,
+      8
+     ],
+     [
+      "Yadir Drake",
+      "RF",
+      ".249",
+      5,
+      8
+     ],
+     [
+      "Roberto Ramos",
+      "1B",
+      ".213",
+      7,
+      7
+     ],
+     [
+      "Jesse Castillo",
+      "DH",
+      ".254",
+      3,
+      7
+     ],
+     [
+      "Ángel Erro",
+      "3B",
+      ".282",
+      0,
+      7
+     ],
+     [
+      "Orlando Piña",
+      "LF",
+      ".227",
+      5,
+      6
+     ],
+     [
+      "Justin Wylie",
+      "2B",
+      ".215",
+      4,
+      6
+     ],
+     [
+      "Alexis Wilson",
+      "C",
+      ".180",
+      3,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Grant Gavin",
+      "3.40",
+      7
+     ],
+     [
+      "Taiga Kamichatani",
+      "3.15",
+      8
+     ],
+     [
+      "Jeff Kinley",
+      "3.65",
+      6
+     ],
+     [
+      "Fabián Anguamea",
+      "3.55",
+      7
+     ],
+     [
+      "Carlos Vázquez",
+      "3.85",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Francisco Peña",
+      "C",
+      ".255",
+      4,
+      5
+     ],
+     [
+      "Alan Espinoza",
+      "C",
+      ".250",
+      2,
+      5
+     ],
+     [
+      "Óscar Colás",
+      "LF",
+      ".265",
+      8,
+      6
+     ],
+     [
+      "Isiah Gilliam",
+      "RF",
+      ".260",
+      7,
+      6
+     ],
+     [
+      "Keven Lamas",
+      "1B",
+      ".270",
+      5,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "SUL",
+    "n": "Sultanes de Monterrey",
+    "b": [
+     [
+      "Víctor Labrada",
+      "CF",
+      ".358",
+      1,
+      9
+     ],
+     [
+      "Carlos Sepúlveda",
+      "2B",
+      ".304",
+      0,
+      9
+     ],
+     [
+      "Donovan Casey",
+      "RF",
+      ".295",
+      3,
+      8
+     ],
+     [
+      "Alejandro Mejía",
+      "3B",
+      ".277",
+      6,
+      8
+     ],
+     [
+      "Ricardo Valenzuela",
+      "1B",
+      ".213",
+      5,
+      6
+     ],
+     [
+      "Fernando Villegas",
+      "LF",
+      ".244",
+      0,
+      7
+     ],
+     [
+      "Riley Unroe",
+      "SS",
+      ".221",
+      3,
+      6
+     ],
+     [
+      "Yermín Mercedes",
+      "DH",
+      ".204",
+      1,
+      6
+     ],
+     [
+      "José Chávez",
+      "C",
+      ".162",
+      2,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Zach Muckenhirn",
+      "2.80",
+      8
+     ],
+     [
+      "Édgar Torres",
+      "3.60",
+      7
+     ],
+     [
+      "Norman Elenes",
+      "3.90",
+      6
+     ],
+     [
+      "Alexis Vera",
+      "4.05",
+      5
+     ],
+     [
+      "Daniel Cruz",
+      "4.20",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Omar Rentería",
+      "C",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Omar Narváez",
+      "C",
+      ".255",
+      4,
+      6
+     ],
+     [
+      "Héctor Jacquez",
+      "CF",
+      ".270",
+      4,
+      5
+     ],
+     [
+      "Carter Aldrete",
+      "3B",
+      ".275",
+      8,
+      6
+     ],
+     [
+      "Emmanuel Ávila",
+      "SS",
+      ".260",
+      2,
+      5
+     ]
+    ]
+   }
+  ],
+  "VEN": [
+   {
+    "c": "CAR",
+    "n": "Leones del Caracas",
+    "b": [
+     [
+      "Víctor Bericoto",
+      "RF",
+      ".376",
+      6,
+      10
+     ],
+     [
+      "Leandro Cedeño",
+      "DH",
+      ".339",
+      5,
+      9
+     ],
+     [
+      "Lenyn Sosa",
+      "3B",
+      ".285",
+      4,
+      8
+     ],
+     [
+      "Wuilfredo Antúnez",
+      "CF",
+      ".350",
+      3,
+      8
+     ],
+     [
+      "Aldrem Corredor",
+      "1B",
+      ".278",
+      2,
+      7
+     ],
+     [
+      "Yonathan Daza",
+      "LF",
+      ".295",
+      1,
+      7
+     ],
+     [
+      "Wilfredo Tovar",
+      "2B",
+      ".268",
+      0,
+      6
+     ],
+     [
+      "Jhonny Pereda",
+      "C",
+      ".252",
+      1,
+      6
+     ],
+     [
+      "Marvin Alcántara",
+      "SS",
+      ".245",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Connor Van Scoyoc",
+      "3.45",
+      7
+     ],
+     [
+      "Wilmer Font",
+      "4.12",
+      6
+     ],
+     [
+      "Carlos Hernández",
+      "3.88",
+      7
+     ],
+     [
+      "Ben Braymer",
+      "4.35",
+      5
+     ],
+     [
+      "Norwith Gudiño",
+      "3.65",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Freddy Fermín",
+      "C",
+      ".270",
+      4,
+      6
+     ],
+     [
+      "Gabriel Noriega",
+      "SS",
+      ".265",
+      1,
+      5
+     ],
+     [
+      "Harold Castro",
+      "2B",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Leonel Espinoza",
+      "LF",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Kenedy Corona",
+      "CF",
+      ".265",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "MAG",
+    "n": "Navegantes del Magallanes",
+    "b": [
+     [
+      "Ángel Reyes",
+      "RF",
+      ".297",
+      10,
+      9
+     ],
+     [
+      "Thairo Estrada",
+      "2B",
+      ".343",
+      3,
+      9
+     ],
+     [
+      "Renato Núñez",
+      "DH",
+      ".312",
+      8,
+      9
+     ],
+     [
+      "Francisco Álvarez",
+      "C",
+      ".257",
+      2,
+      8
+     ],
+     [
+      "Rougned Odor",
+      "3B",
+      ".270",
+      4,
+      7
+     ],
+     [
+      "Jhostynxon García",
+      "CF",
+      ".288",
+      3,
+      7
+     ],
+     [
+      "Carlos Rodríguez",
+      "LF",
+      ".302",
+      1,
+      7
+     ],
+     [
+      "Breyvic Valera",
+      "1B",
+      ".265",
+      0,
+      6
+     ],
+     [
+      "José Gómez",
+      "SS",
+      ".250",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Bryan Mata",
+      "1.50",
+      10
+     ],
+     [
+      "Jesús Tinoco",
+      "3.20",
+      8
+     ],
+     [
+      "Felipe Vázquez",
+      "2.85",
+      8
+     ],
+     [
+      "Ricardo Sánchez",
+      "4.05",
+      6
+     ],
+     [
+      "Wilmer De Jesús Flores",
+      "3.95",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Eliézer Alfonzo Jr.",
+      "C",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Tucupita Marcano",
+      "2B",
+      ".270",
+      2,
+      6
+     ],
+     [
+      "Luis Sardiñas",
+      "SS",
+      ".275",
+      3,
+      6
+     ],
+     [
+      "Pablo Sandoval",
+      "1B",
+      ".260",
+      5,
+      6
+     ],
+     [
+      "Leandro Pineda",
+      "LF",
+      ".265",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TIG",
+    "n": "Tigres de Aragua",
+    "b": [
+     [
+      "Jorbit Vivas",
+      "2B",
+      ".405",
+      2,
+      9
+     ],
+     [
+      "David Rodríguez",
+      "1B",
+      ".339",
+      7,
+      9
+     ],
+     [
+      "Gorkys Hernández",
+      "CF",
+      ".318",
+      3,
+      8
+     ],
+     [
+      "Oswaldo Cabrera",
+      "LF",
+      ".310",
+      2,
+      8
+     ],
+     [
+      "José Peraza",
+      "SS",
+      ".275",
+      1,
+      7
+     ],
+     [
+      "Leobaldo Piña",
+      "3B",
+      ".282",
+      2,
+      7
+     ],
+     [
+      "René Pinto",
+      "C",
+      ".260",
+      3,
+      6
+     ],
+     [
+      "Alberth Martínez",
+      "RF",
+      ".268",
+      4,
+      6
+     ],
+     [
+      "Lorenzo Cedrola",
+      "DH",
+      ".258",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "José González",
+      "1.98",
+      9
+     ],
+     [
+      "Luis Pacheco",
+      "2.75",
+      8
+     ],
+     [
+      "Jean Pinto",
+      "4.20",
+      6
+     ],
+     [
+      "Christian Mejías",
+      "3.40",
+      7
+     ],
+     [
+      "Ronnie Williams",
+      "4.55",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Jesús Rodríguez",
+      "C",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Jermaine Palacios",
+      "SS",
+      ".275",
+      4,
+      6
+     ],
+     [
+      "Mason Martin",
+      "1B",
+      ".250",
+      12,
+      6
+     ],
+     [
+      "Eduardo Escobar",
+      "3B",
+      ".260",
+      5,
+      6
+     ],
+     [
+      "Leobaldo Cabrera",
+      "LF",
+      ".270",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "LAR",
+    "n": "Cardenales de Lara",
+    "b": [
+     [
+      "Rangel Ravelo",
+      "1B",
+      ".340",
+      2,
+      8
+     ],
+     [
+      "Luisangel Acuña",
+      "SS",
+      ".315",
+      1,
+      8
+     ],
+     [
+      "Ildemaro Vargas",
+      "3B",
+      ".280",
+      3,
+      7
+     ],
+     [
+      "Yohendrick Piñango",
+      "LF",
+      ".305",
+      2,
+      7
+     ],
+     [
+      "Danry Vásquez",
+      "RF",
+      ".295",
+      3,
+      7
+     ],
+     [
+      "Alí Sánchez",
+      "C",
+      ".250",
+      4,
+      6
+     ],
+     [
+      "Juan Yépez",
+      "DH",
+      ".272",
+      2,
+      6
+     ],
+     [
+      "Rafael Ortega",
+      "CF",
+      ".288",
+      0,
+      6
+     ],
+     [
+      "Jesús Bastidas",
+      "2B",
+      ".262",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Máximo Castillo",
+      "3.55",
+      7
+     ],
+     [
+      "Scott Engler",
+      "2.90",
+      8
+     ],
+     [
+      "Edwin Escobar",
+      "3.70",
+      6
+     ],
+     [
+      "Erasmo Ramírez",
+      "4.10",
+      6
+     ],
+     [
+      "Gustavo Rodríguez",
+      "3.30",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Willians Astudillo",
+      "C",
+      ".280",
+      3,
+      6
+     ],
+     [
+      "Eduardo García",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Yonny Hernández",
+      "2B",
+      ".270",
+      1,
+      5
+     ],
+     [
+      "Damiano Palmegiani",
+      "1B",
+      ".255",
+      8,
+      5
+     ],
+     [
+      "Samuel Zavala",
+      "RF",
+      ".260",
+      4,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "TIB",
+    "n": "Tiburones de La Guaira",
+    "b": [
+     [
+      "Jorge Barrosa",
+      "CF",
+      ".349",
+      3,
+      8
+     ],
+     [
+      "Gabriel Arias",
+      "SS",
+      ".406",
+      2,
+      9
+     ],
+     [
+      "Jurickson Profar",
+      "LF",
+      ".298",
+      4,
+      8
+     ],
+     [
+      "Simón Muzziotti",
+      "RF",
+      ".310",
+      2,
+      7
+     ],
+     [
+      "Luis Lara",
+      "DH",
+      ".244",
+      0,
+      6
+     ],
+     [
+      "Alcides Escobar",
+      "2B",
+      ".270",
+      0,
+      6
+     ],
+     [
+      "Jadher Areinamo",
+      "3B",
+      ".285",
+      1,
+      6
+     ],
+     [
+      "Sebastián Rivero",
+      "C",
+      ".255",
+      1,
+      5
+     ],
+     [
+      "Juniel Querecuto",
+      "1B",
+      ".260",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Elieser Hernández",
+      "3.80",
+      7
+     ],
+     [
+      "Pedro Rodríguez",
+      "2.50",
+      7
+     ],
+     [
+      "Stiven Cruz",
+      "4.25",
+      5
+     ],
+     [
+      "Rafael Cova",
+      "3.95",
+      6
+     ],
+     [
+      "Jorgan Cavanerio",
+      "4.40",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Tomás Telis",
+      "C",
+      ".270",
+      2,
+      5
+     ],
+     [
+      "Brayan Rocchio",
+      "SS",
+      ".260",
+      4,
+      6
+     ],
+     [
+      "Daniel Montaño",
+      "LF",
+      ".265",
+      4,
+      5
+     ],
+     [
+      "Hedbert Pérez",
+      "RF",
+      ".255",
+      6,
+      5
+     ],
+     [
+      "Máximo Acosta",
+      "2B",
+      ".270",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "ZUL",
+    "n": "Águilas del Zulia",
+    "b": [
+     [
+      "Víctor Arias",
+      "LF",
+      ".333",
+      5,
+      8
+     ],
+     [
+      "Alí Castillo",
+      "2B",
+      ".315",
+      0,
+      7
+     ],
+     [
+      "Andrés Chaparro",
+      "1B",
+      ".295",
+      6,
+      8
+     ],
+     [
+      "Yonathan Perlaza",
+      "DH",
+      ".289",
+      4,
+      8
+     ],
+     [
+      "Osleivis Basabe",
+      "3B",
+      ".300",
+      2,
+      7
+     ],
+     [
+      "Jaison Chourio",
+      "CF",
+      ".285",
+      1,
+      7
+     ],
+     [
+      "Aron Estrada",
+      "SS",
+      ".275",
+      0,
+      6
+     ],
+     [
+      "Luis Castro",
+      "RF",
+      ".268",
+      2,
+      6
+     ],
+     [
+      "José Godoy",
+      "C",
+      ".250",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Silvino Bracho",
+      "3.10",
+      8
+     ],
+     [
+      "Yonny Chirinos",
+      "3.85",
+      7
+     ],
+     [
+      "Jonaiker Villalobos",
+      "4.15",
+      6
+     ],
+     [
+      "Nick Fanti",
+      "3.60",
+      6
+     ],
+     [
+      "Andry Lara",
+      "4.30",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Elías Díaz",
+      "C",
+      ".260",
+      5,
+      6
+     ],
+     [
+      "Yohel Pozo",
+      "C",
+      ".255",
+      4,
+      5
+     ],
+     [
+      "Aeverson Arteaga",
+      "SS",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Jackson Chourio",
+      "CF",
+      ".275",
+      8,
+      7
+     ],
+     [
+      "Gabriel Martínez",
+      "LF",
+      ".260",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "BRA",
+    "n": "Bravos de Margarita",
+    "b": [
+     [
+      "Carlos Pérez",
+      "1B",
+      ".344",
+      10,
+      9
+     ],
+     [
+      "Edward Olivares",
+      "CF",
+      ".326",
+      3,
+      8
+     ],
+     [
+      "Alexi Amarista",
+      "2B",
+      ".305",
+      1,
+      7
+     ],
+     [
+      "Wilson García",
+      "DH",
+      ".296",
+      5,
+      7
+     ],
+     [
+      "Moisés Gómez",
+      "RF",
+      ".278",
+      5,
+      7
+     ],
+     [
+      "José Martínez",
+      "3B",
+      ".292",
+      1,
+      6
+     ],
+     [
+      "Ramón Flores",
+      "LF",
+      ".270",
+      0,
+      6
+     ],
+     [
+      "Francisco Arcia",
+      "C",
+      ".258",
+      1,
+      5
+     ],
+     [
+      "Kevin Vicuña",
+      "SS",
+      ".252",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Junior Guerra",
+      "3.75",
+      7
+     ],
+     [
+      "Jorge García",
+      "3.95",
+      6
+     ],
+     [
+      "Osmer Morales",
+      "4.20",
+      6
+     ],
+     [
+      "Félix Doubront",
+      "4.45",
+      5
+     ],
+     [
+      "Claudio Custodio",
+      "3.50",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "José Herrera",
+      "C",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Jonathan Villar",
+      "2B",
+      ".265",
+      4,
+      6
+     ],
+     [
+      "Lizandro Espinoza",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Diosbel Arias",
+      "3B",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Alfonsin Rosario",
+      "RF",
+      ".255",
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "ANZ",
+    "n": "Caribes de Anzoátegui",
+    "b": [
+     [
+      "Gabriel González",
+      "LF",
+      ".378",
+      7,
+      9
+     ],
+     [
+      "Herlis Rodríguez",
+      "CF",
+      ".305",
+      2,
+      7
+     ],
+     [
+      "Hernán Pérez",
+      "1B",
+      ".288",
+      3,
+      7
+     ],
+     [
+      "Balbino Fuenmayor",
+      "DH",
+      ".295",
+      4,
+      7
+     ],
+     [
+      "Romer Cuadrado",
+      "RF",
+      ".275",
+      3,
+      6
+     ],
+     [
+      "Orlando Arcia",
+      "SS",
+      ".268",
+      2,
+      6
+     ],
+     [
+      "Leonel Valera",
+      "3B",
+      ".272",
+      1,
+      6
+     ],
+     [
+      "Carlos Mendoza",
+      "2B",
+      ".280",
+      0,
+      6
+     ],
+     [
+      "Jesús Sucre",
+      "C",
+      ".245",
+      0,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "José Rodríguez",
+      "3.65",
+      7
+     ],
+     [
+      "Oswald Mori",
+      "4.35",
+      5
+     ],
+     [
+      "Harold Chirino",
+      "3.90",
+      6
+     ],
+     [
+      "Emerson Martínez",
+      "4.10",
+      5
+     ],
+     [
+      "Joander Suárez",
+      "4.50",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Wilmer Pérez",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "César Izturis Jr.",
+      "SS",
+      ".260",
+      1,
+      5
+     ],
+     [
+      "José Fernández",
+      "2B",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Jacob Teter",
+      "1B",
+      ".270",
+      10,
+      6
+     ],
+     [
+      "Diego Infante",
+      "LF",
+      ".265",
+      3,
+      5
+     ]
+    ]
+   }
+  ],
+  "PUR": [
+   {
+    "c": "SAN",
+    "n": "Cangrejeros de Santurce",
+    "b": [
+     [
+      "Rubén Castro",
+      "RF",
+      ".328",
+      0,
+      8
+     ],
+     [
+      "Jeremy Arocho",
+      "2B",
+      ".306",
+      0,
+      7
+     ],
+     [
+      "Henry Ramos",
+      "LF",
+      ".291",
+      4,
+      8
+     ],
+     [
+      "Roy Morales",
+      "C",
+      ".288",
+      0,
+      7
+     ],
+     [
+      "Yadiel Rivera",
+      "3B",
+      ".255",
+      0,
+      6
+     ],
+     [
+      "Johneshwy Fargas",
+      "CF",
+      ".245",
+      2,
+      6
+     ],
+     [
+      "Brian Navarreto",
+      "DH",
+      ".226",
+      0,
+      5
+     ],
+     [
+      "Yariel González",
+      "1B",
+      ".204",
+      1,
+      5
+     ],
+     [
+      "Jack López",
+      "SS",
+      ".179",
+      0,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Jhonathan Díaz",
+      "0.49",
+      10
+     ],
+     [
+      "Eduardo Rivera",
+      "1.15",
+      9
+     ],
+     [
+      "José Álvarez",
+      "0.98",
+      8
+     ],
+     [
+      "Teppei Mataki",
+      "1.72",
+      7
+     ],
+     [
+      "Adalberto Flores",
+      "2.45",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Christian Vázquez",
+      "C",
+      ".250",
+      3,
+      6
+     ],
+     [
+      "Edwin Arroyo",
+      "SS",
+      ".270",
+      4,
+      6
+     ],
+     [
+      "Adrián Del Castillo",
+      "C",
+      ".260",
+      5,
+      5
+     ],
+     [
+      "Andrew Velázquez",
+      "2B",
+      ".255",
+      3,
+      5
+     ],
+     [
+      "Juan Cruz",
+      "3B",
+      ".260",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CAG",
+    "n": "Criollos de Caguas",
+    "b": [
+     [
+      "Orlando Martínez",
+      "LF",
+      ".295",
+      1,
+      7
+     ],
+     [
+      "Vimael Machín",
+      "1B",
+      ".268",
+      2,
+      8
+     ],
+     [
+      "Ezequiel Pagán",
+      "CF",
+      ".253",
+      3,
+      7
+     ],
+     [
+      "Ónix Vega",
+      "C",
+      ".250",
+      1,
+      6
+     ],
+     [
+      "Manny García",
+      "3B",
+      ".247",
+      3,
+      6
+     ],
+     [
+      "Nelson Velázquez",
+      "RF",
+      ".246",
+      3,
+      7
+     ],
+     [
+      "Devin Mann",
+      "2B",
+      ".232",
+      2,
+      6
+     ],
+     [
+      "Jonathan Morales",
+      "DH",
+      ".218",
+      2,
+      5
+     ],
+     [
+      "Luis Vázquez",
+      "SS",
+      ".210",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "José de León",
+      "0.93",
+      8
+     ],
+     [
+      "Alex Sanabia",
+      "1.84",
+      8
+     ],
+     [
+      "Derrick Adams",
+      "1.99",
+      8
+     ],
+     [
+      "Travis Lakins",
+      "2.10",
+      7
+     ],
+     [
+      "Dereck Rodríguez",
+      "2.12",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "José Miranda",
+      "3B",
+      ".270",
+      8,
+      7
+     ],
+     [
+      "Tomás Nido",
+      "C",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Gabriel Cancel",
+      "2B",
+      ".265",
+      6,
+      6
+     ],
+     [
+      "Edison Mora",
+      "LF",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Ismael Salgado",
+      "RF",
+      ".255",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "MGY",
+    "n": "Indios de Mayagüez",
+    "b": [
+     [
+      "Anthony García",
+      "DH",
+      ".311",
+      5,
+      9
+     ],
+     [
+      "Mario Feliciano",
+      "C",
+      ".286",
+      0,
+      7
+     ],
+     [
+      "David MacKinnon",
+      "1B",
+      ".269",
+      1,
+      7
+     ],
+     [
+      "Danny Ortiz",
+      "LF",
+      ".247",
+      4,
+      7
+     ],
+     [
+      "Emmanuel Rivera",
+      "3B",
+      ".229",
+      1,
+      6
+     ],
+     [
+      "Isan Díaz",
+      "SS",
+      ".219",
+      4,
+      7
+     ],
+     [
+      "Shed Long Jr.",
+      "2B",
+      ".214",
+      0,
+      5
+     ],
+     [
+      "Eddie Rosario",
+      "RF",
+      ".212",
+      0,
+      6
+     ],
+     [
+      "Brian Rey",
+      "CF",
+      ".198",
+      0,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Luis Leroy Cruz",
+      "0.95",
+      9
+     ],
+     [
+      "Carlos Francisco",
+      "1.17",
+      8
+     ],
+     [
+      "Justin Yeager",
+      "1.90",
+      8
+     ],
+     [
+      "Carlos Espinosa",
+      "2.56",
+      7
+     ],
+     [
+      "Daryl Thompson",
+      "2.81",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Edwin Ríos",
+      "1B",
+      ".260",
+      6,
+      6
+     ],
+     [
+      "Matthew Lugo",
+      "CF",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Carlos Cortez",
+      "LF",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Luis Campusano",
+      "C",
+      ".260",
+      4,
+      5
+     ],
+     [
+      "Darell Hernaíz",
+      "SS",
+      ".265",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "PON",
+    "n": "Leones de Ponce",
+    "b": [
+     [
+      "Zander Wiel",
+      "1B",
+      ".333",
+      3,
+      8
+     ],
+     [
+      "Bryan Miranda",
+      "LF",
+      ".281",
+      0,
+      6
+     ],
+     [
+      "Benny Montgomery",
+      "CF",
+      ".254",
+      0,
+      6
+     ],
+     [
+      "Osvaldo Martínez",
+      "SS",
+      ".248",
+      0,
+      6
+     ],
+     [
+      "Edwin Díaz",
+      "3B",
+      ".246",
+      9,
+      9
+     ],
+     [
+      "Josh Altmann",
+      "DH",
+      ".240",
+      4,
+      7
+     ],
+     [
+      "Lázaro Armenteros",
+      "RF",
+      ".232",
+      0,
+      5
+     ],
+     [
+      "Connor Owings",
+      "2B",
+      ".225",
+      1,
+      5
+     ],
+     [
+      "Sammy Hernández",
+      "C",
+      ".191",
+      1,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Zack Leban",
+      "0.95",
+      8
+     ],
+     [
+      "Erik Rivera",
+      "1.04",
+      8
+     ],
+     [
+      "Koji Fukutani",
+      "1.74",
+      7
+     ],
+     [
+      "Alexis Rivero",
+      "3.09",
+      6
+     ],
+     [
+      "Yoanys Quiala",
+      "3.22",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Romeo Sanabria",
+      "1B",
+      ".275",
+      8,
+      6
+     ],
+     [
+      "Richie Palacios",
+      "2B",
+      ".270",
+      4,
+      6
+     ],
+     [
+      "Víctor Caratini",
+      "C",
+      ".265",
+      6,
+      6
+     ],
+     [
+      "Eli Serrano",
+      "CF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Chris Arroyo",
+      "SS",
+      ".255",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "CRN",
+    "n": "Gigantes de Carolina",
+    "b": [
+     [
+      "Anthony Vilar",
+      "2B",
+      ".368",
+      0,
+      9
+     ],
+     [
+      "Bryan Torres",
+      "CF",
+      ".308",
+      0,
+      8
+     ],
+     [
+      "Jan Hernández",
+      "RF",
+      ".271",
+      1,
+      7
+     ],
+     [
+      "Johnathan Rodríguez",
+      "LF",
+      ".245",
+      4,
+      7
+     ],
+     [
+      "Alexis Pantoja",
+      "SS",
+      ".255",
+      2,
+      6
+     ],
+     [
+      "Roberto Peña",
+      "C",
+      ".250",
+      0,
+      5
+     ],
+     [
+      "Edrick Félix",
+      "3B",
+      ".250",
+      0,
+      5
+     ],
+     [
+      "Gabriel Cancel",
+      "DH",
+      ".217",
+      2,
+      5
+     ],
+     [
+      "Abimelec Ortiz",
+      "1B",
+      ".188",
+      3,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Osvaldo Berríos",
+      "0.45",
+      9
+     ],
+     [
+      "José Espada",
+      "0.63",
+      9
+     ],
+     [
+      "Jhon Vargas",
+      "1.93",
+      7
+     ],
+     [
+      "Eddy Reynoso",
+      "2.00",
+      7
+     ],
+     [
+      "Shintaro Fujinami",
+      "3.05",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Sabín Ceballos",
+      "3B",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Jandaniel González",
+      "C",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Derek Datil",
+      "LF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Diego Rosa",
+      "C",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Yasser Mercedes",
+      "RF",
+      ".255",
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "SJU",
+    "n": "Senadores de San Juan",
+    "b": [
+     [
+      "Cornelius Randolph",
+      "LF",
+      ".378",
+      0,
+      8
+     ],
+     [
+      "Zach Dezenzo",
+      "3B",
+      ".361",
+      0,
+      8
+     ],
+     [
+      "Ramón Rodríguez",
+      "C",
+      ".304",
+      0,
+      7
+     ],
+     [
+      "Jan Mercado",
+      "2B",
+      ".274",
+      1,
+      6
+     ],
+     [
+      "Abdiel Layer",
+      "RF",
+      ".241",
+      3,
+      6
+     ],
+     [
+      "Johnny Olmstead",
+      "1B",
+      ".239",
+      1,
+      5
+     ],
+     [
+      "Jadiel Sánchez",
+      "CF",
+      ".237",
+      0,
+      5
+     ],
+     [
+      "José Abreu",
+      "DH",
+      ".221",
+      5,
+      7
+     ],
+     [
+      "Brice Matthews",
+      "SS",
+      ".200",
+      4,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Ralph Garza Jr.",
+      "0.66",
+      8
+     ],
+     [
+      "Miguel Martínez",
+      "1.52",
+      9
+     ],
+     [
+      "Julián García",
+      "2.35",
+      7
+     ],
+     [
+      "Nick Horvath",
+      "2.43",
+      7
+     ],
+     [
+      "Sidney Duprey",
+      "2.65",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Randal Díaz",
+      "2B",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Kenen Irizarry",
+      "SS",
+      ".265",
+      2,
+      5
+     ],
+     [
+      "Christian Encarnación-Strand",
+      "1B",
+      ".255",
+      10,
+      6
+     ],
+     [
+      "Emanuel García",
+      "CF",
+      ".260",
+      4,
+      5
+     ],
+     [
+      "Delvin Pérez",
+      "3B",
+      ".250",
+      2,
+      5
+     ]
+    ]
+   }
+  ],
+  "JPN": [
+   {
+    "c": "YOM",
+    "n": "Yomiuri Giants",
+    "b": [
+     [
+      "Yoshihiro Maru",
+      "LF",
+      ".278",
+      14,
+      8
+     ],
+     [
+      "Naoki Yoshikawa",
+      "2B",
+      ".287",
+      5,
+      7
+     ],
+     [
+      "Kazuma Okamoto",
+      "1B",
+      ".280",
+      27,
+      9
+     ],
+     [
+      "Hayato Sakamoto",
+      "3B",
+      ".238",
+      7,
+      6
+     ],
+     [
+      "Elier Hernandez",
+      "RF",
+      ".294",
+      8,
+      8
+     ],
+     [
+      "Shunsuke Sasaki",
+      "CF",
+      ".264",
+      4,
+      6
+     ],
+     [
+      "Takumi Oshiro",
+      "C",
+      ".254",
+      3,
+      6
+     ],
+     [
+      "Makoto Kadowaki",
+      "SS",
+      ".243",
+      0,
+      5
+     ],
+     [
+      "Yuto Akihiro",
+      "DH",
+      ".274",
+      2,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Tomoyuki Sugano",
+      "1.67",
+      10
+     ],
+     [
+      "Shosei Togo",
+      "1.95",
+      9
+     ],
+     [
+      "Foster Griffin",
+      "3.01",
+      7
+     ],
+     [
+      "Iori Yamasaki",
+      "2.81",
+      8
+     ],
+     [
+      "Kai Yokokawa",
+      "3.31",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Yukinori Kishida",
+      "C",
+      ".240",
+      2,
+      4
+     ],
+     [
+      "Seiji Kobayashi",
+      "C",
+      ".235",
+      1,
+      4
+     ],
+     [
+      "Yuta Izuguchi",
+      "2B",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Shogo Asano",
+      "LF",
+      ".260",
+      4,
+      5
+     ],
+     [
+      "Masaya Hagio",
+      "RF",
+      ".250",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "HAN",
+    "n": "Hanshin Tigers",
+    "b": [
+     [
+      "Koji Chikamoto",
+      "CF",
+      ".285",
+      6,
+      8
+     ],
+     [
+      "Takumu Nakano",
+      "2B",
+      ".232",
+      1,
+      5
+     ],
+     [
+      "Shota Morishita",
+      "RF",
+      ".275",
+      16,
+      8
+     ],
+     [
+      "Yusuke Oyama",
+      "1B",
+      ".259",
+      14,
+      7
+     ],
+     [
+      "Teruaki Sato",
+      "3B",
+      ".268",
+      16,
+      8
+     ],
+     [
+      "Ukyo Maegawa",
+      "LF",
+      ".269",
+      4,
+      6
+     ],
+     [
+      "Seishiro Sakamoto",
+      "C",
+      ".223",
+      0,
+      4
+     ],
+     [
+      "Seiya Kinami",
+      "SS",
+      ".214",
+      1,
+      4
+     ],
+     [
+      "Sheldon Neuse",
+      "DH",
+      ".231",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Hiroto Saiki",
+      "1.83",
+      10
+     ],
+     [
+      "Shoki Murakami",
+      "2.58",
+      8
+     ],
+     [
+      "Kotaro Ohtake",
+      "2.80",
+      7
+     ],
+     [
+      "Jeremy Beasley",
+      "2.47",
+      8
+     ],
+     [
+      "Masashi Itoh",
+      "3.33",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Ryutaro Umeno",
+      "C",
+      ".240",
+      3,
+      5
+     ],
+     [
+      "Ryuhei Obata",
+      "SS",
+      ".250",
+      1,
+      4
+     ],
+     [
+      "Takahiro Kumagai",
+      "2B",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Kairi Shimada",
+      "CF",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Hiroshi Toyoda",
+      "LF",
+      ".250",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "HIR",
+    "n": "Hiroshima Toyo Carp",
+    "b": [
+     [
+      "Shogo Akiyama",
+      "CF",
+      ".289",
+      4,
+      7
+     ],
+     [
+      "Kaito Kozono",
+      "SS",
+      ".280",
+      2,
+      7
+     ],
+     [
+      "Shogo Sakakura",
+      "C",
+      ".279",
+      12,
+      8
+     ],
+     [
+      "Ryosuke Kikuchi",
+      "2B",
+      ".241",
+      9,
+      6
+     ],
+     [
+      "Masaya Yano",
+      "RF",
+      ".260",
+      2,
+      6
+     ],
+     [
+      "Takayoshi Noma",
+      "LF",
+      ".271",
+      1,
+      6
+     ],
+     [
+      "Shota Suekane",
+      "1B",
+      ".238",
+      9,
+      6
+     ],
+     [
+      "Kota Hayashi",
+      "3B",
+      ".270",
+      5,
+      6
+     ],
+     [
+      "Keisuke Sato",
+      "DH",
+      ".288",
+      4,
+      7
+     ]
+    ],
+    "p": [
+     [
+      "Daichi Ohsera",
+      "1.86",
+      10
+     ],
+     [
+      "Hiroki Tokoda",
+      "2.48",
+      8
+     ],
+     [
+      "Masato Morishita",
+      "2.55",
+      8
+     ],
+     [
+      "Makoto Aduwa",
+      "3.13",
+      7
+     ],
+     [
+      "Aren Kuri",
+      "3.21",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Tsubasa Aizawa",
+      "C",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Tomoki Ishihara",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Shota Dobayashi",
+      "3B",
+      ".260",
+      8,
+      6
+     ],
+     [
+      "Tai Sasaki",
+      "RF",
+      ".265",
+      6,
+      6
+     ],
+     [
+      "Sandro Fabian",
+      "LF",
+      ".255",
+      7,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "CHU",
+    "n": "Chunichi Dragons",
+    "b": [
+     [
+      "Hiroki Fukunaga",
+      "LF",
+      ".306",
+      6,
+      7
+     ],
+     [
+      "Kaito Muramatsu",
+      "CF",
+      ".275",
+      1,
+      6
+     ],
+     [
+      "Seiya Hosokawa",
+      "RF",
+      ".292",
+      23,
+      9
+     ],
+     [
+      "Dayan Viciedo",
+      "1B",
+      ".300",
+      8,
+      8
+     ],
+     [
+      "Takaya Ishikawa",
+      "3B",
+      ".272",
+      4,
+      6
+     ],
+     [
+      "Shunta Goto",
+      "2B",
+      ".313",
+      2,
+      6
+     ],
+     [
+      "Mikiya Tanaka",
+      "SS",
+      ".224",
+      2,
+      4
+     ],
+     [
+      "Takuya Kinoshita",
+      "C",
+      ".248",
+      3,
+      5
+     ],
+     [
+      "Sho Nakata",
+      "DH",
+      ".217",
+      4,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Hiroto Takahashi",
+      "1.38",
+      10
+     ],
+     [
+      "Shinnosuke Ogasawara",
+      "3.12",
+      6
+     ],
+     [
+      "Takahiro Matsuba",
+      "3.09",
+      6
+     ],
+     [
+      "Yuya Yanagi",
+      "3.45",
+      5
+     ],
+     [
+      "Hideaki Wakui",
+      "3.87",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Takuma Kato",
+      "C",
+      ".240",
+      2,
+      4
+     ],
+     [
+      "Yuta Ishii",
+      "C",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Shuhei Takahashi",
+      "3B",
+      ".275",
+      8,
+      6
+     ],
+     [
+      "Yutaro Itayama",
+      "CF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Jason Vosler",
+      "1B",
+      ".250",
+      10,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "YAK",
+    "n": "Tokyo Yakult Swallows",
+    "b": [
+     [
+      "Hideki Nagaoka",
+      "SS",
+      ".288",
+      6,
+      7
+     ],
+     [
+      "Tetsuto Yamada",
+      "2B",
+      ".226",
+      7,
+      6
+     ],
+     [
+      "Domingo Santana",
+      "LF",
+      ".315",
+      17,
+      9
+     ],
+     [
+      "Munetaka Murakami",
+      "3B",
+      ".244",
+      33,
+      9
+     ],
+     [
+      "Jose Osuna",
+      "1B",
+      ".267",
+      17,
+      7
+     ],
+     [
+      "Yasutaka Shiomi",
+      "CF",
+      ".267",
+      3,
+      6
+     ],
+     [
+      "Kazuya Maruyama",
+      "RF",
+      ".250",
+      1,
+      5
+     ],
+     [
+      "Yuhei Nakamura",
+      "C",
+      ".223",
+      0,
+      4
+     ],
+     [
+      "Nori Aoki",
+      "DH",
+      ".229",
+      0,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Kojiro Yoshimura",
+      "3.19",
+      6
+     ],
+     [
+      "Cy Sneed",
+      "5.03",
+      4
+     ],
+     [
+      "Yasuhiro Ogawa",
+      "4.65",
+      4
+     ],
+     [
+      "Yasunobu Okugawa",
+      "3.68",
+      5
+     ],
+     [
+      "Miguel Yajure",
+      "4.12",
+      5
+     ]
+    ],
+    "s": [
+     [
+      "Yudai Koga",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Seiya Hashimoto",
+      "C",
+      ".240",
+      1,
+      4
+     ],
+     [
+      "Yukihiro Iwata",
+      "LF",
+      ".255",
+      3,
+      5
+     ],
+     [
+      "Eigoro Mogi",
+      "2B",
+      ".250",
+      2,
+      5
+     ],
+     [
+      "Ryusei Takeoka",
+      "SS",
+      ".260",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "YOK",
+    "n": "Yokohama DeNA BayStars",
+    "b": [
+     [
+      "Masayuki Kuwahara",
+      "CF",
+      ".277",
+      3,
+      6
+     ],
+     [
+      "Ryuki Watarai",
+      "RF",
+      ".267",
+      4,
+      6
+     ],
+     [
+      "Tyler Austin",
+      "1B",
+      ".316",
+      25,
+      10
+     ],
+     [
+      "Shugo Maki",
+      "2B",
+      ".294",
+      23,
+      9
+     ],
+     [
+      "Toshiro Miyazaki",
+      "3B",
+      ".283",
+      14,
+      8
+     ],
+     [
+      "Keita Sano",
+      "LF",
+      ".273",
+      8,
+      7
+     ],
+     [
+      "Yudai Yamamoto",
+      "C",
+      ".287",
+      5,
+      7
+     ],
+     [
+      "Yota Kyoda",
+      "SS",
+      ".239",
+      0,
+      4
+     ],
+     [
+      "Yoshitomo Tsutsugo",
+      "DH",
+      ".260",
+      7,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Katsuki Azuma",
+      "2.16",
+      9
+     ],
+     [
+      "Andre Jackson",
+      "2.90",
+      7
+     ],
+     [
+      "Shinichi Ohnuki",
+      "2.85",
+      7
+     ],
+     [
+      "Anthony Kay",
+      "3.42",
+      6
+     ],
+     [
+      "Yutaro Ishida",
+      "3.15",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Shion Matsuo",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Yasutaka Tobashira",
+      "C",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Masaki Mimori",
+      "2B",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Kazuki Kamizato",
+      "CF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Mike Ford",
+      "1B",
+      ".250",
+      12,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "SOF",
+    "n": "Fukuoka SoftBank Hawks",
+    "b": [
+     [
+      "Ukyo Shuto",
+      "CF",
+      ".269",
+      2,
+      6
+     ],
+     [
+      "Kenta Imamiya",
+      "SS",
+      ".262",
+      6,
+      6
+     ],
+     [
+      "Yuki Yanagita",
+      "RF",
+      ".286",
+      14,
+      8
+     ],
+     [
+      "Hotaka Yamakawa",
+      "1B",
+      ".247",
+      34,
+      9
+     ],
+     [
+      "Kensuke Kondoh",
+      "LF",
+      ".314",
+      19,
+      10
+     ],
+     [
+      "Ryoya Kurihara",
+      "3B",
+      ".273",
+      20,
+      8
+     ],
+     [
+      "Takuya Kai",
+      "C",
+      ".256",
+      5,
+      6
+     ],
+     [
+      "Taisei Makihara",
+      "2B",
+      ".283",
+      2,
+      6
+     ],
+     [
+      "Tomoya Masaki",
+      "DH",
+      ".270",
+      7,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Livan Moinelo",
+      "1.88",
+      10
+     ],
+     [
+      "Carter Stewart",
+      "1.95",
+      9
+     ],
+     [
+      "Kohei Arihara",
+      "2.37",
+      8
+     ],
+     [
+      "Tomohisa Ohzeki",
+      "2.51",
+      8
+     ],
+     [
+      "Ryosuke Ohtsu",
+      "2.87",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Takashi Umino",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Kenta Tanigawara",
+      "C",
+      ".240",
+      1,
+      4
+     ],
+     [
+      "Hikaru Kawase",
+      "SS",
+      ".255",
+      1,
+      4
+     ],
+     [
+      "Tatsuru Yanagimachi",
+      "1B",
+      ".265",
+      5,
+      6
+     ],
+     [
+      "Akira Nakamura",
+      "LF",
+      ".270",
+      4,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "NIP",
+    "n": "Hokkaido Nippon-Ham Fighters",
+    "b": [
+     [
+      "Go Matsumoto",
+      "CF",
+      ".236",
+      1,
+      4
+     ],
+     [
+      "Yua Tamiya",
+      "SS",
+      ".277",
+      3,
+      6
+     ],
+     [
+      "Shun Mizutani",
+      "LF",
+      ".287",
+      9,
+      7
+     ],
+     [
+      "Franmil Reyes",
+      "DH",
+      ".290",
+      25,
+      9
+     ],
+     [
+      "Kotaro Kiyomiya",
+      "1B",
+      ".300",
+      15,
+      8
+     ],
+     [
+      "Chusei Mannami",
+      "RF",
+      ".252",
+      18,
+      7
+     ],
+     [
+      "Yuya Gunji",
+      "3B",
+      ".256",
+      12,
+      6
+     ],
+     [
+      "Ariel Martinez",
+      "C",
+      ".234",
+      13,
+      6
+     ],
+     [
+      "Tatsuki Mizuno",
+      "2B",
+      ".220",
+      7,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Hiromi Itoh",
+      "2.66",
+      8
+     ],
+     [
+      "Takayuki Kato",
+      "2.71",
+      7
+     ],
+     [
+      "Shoma Kanemura",
+      "2.38",
+      8
+     ],
+     [
+      "Sachiya Yamasaki",
+      "3.18",
+      6
+     ],
+     [
+      "Drew VerHagen",
+      "3.24",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Yuki Nomura",
+      "3B",
+      ".280",
+      10,
+      7
+     ],
+     [
+      "Yuya Shinto",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Ryota Isobata",
+      "CF",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Haruki Nishikawa",
+      "LF",
+      ".270",
+      3,
+      6
+     ],
+     [
+      "Takuya Nakashima",
+      "SS",
+      ".255",
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "LOT",
+    "n": "Chiba Lotte Marines",
+    "b": [
+     [
+      "Hiromi Oka",
+      "CF",
+      ".287",
+      7,
+      8
+     ],
+     [
+      "Yudai Fujioka",
+      "2B",
+      ".256",
+      5,
+      6
+     ],
+     [
+      "Gregory Polanco",
+      "LF",
+      ".243",
+      23,
+      8
+     ],
+     [
+      "Neftali Soto",
+      "1B",
+      ".269",
+      21,
+      8
+     ],
+     [
+      "Koki Yamaguchi",
+      "RF",
+      ".239",
+      9,
+      6
+     ],
+     [
+      "Toshiya Sato",
+      "C",
+      ".278",
+      5,
+      7
+     ],
+     [
+      "Shogo Nakamura",
+      "3B",
+      ".234",
+      4,
+      5
+     ],
+     [
+      "Atsuki Tomosugi",
+      "SS",
+      ".206",
+      0,
+      3
+     ],
+     [
+      "Kyota Fujiwara",
+      "DH",
+      ".290",
+      2,
+      6
+     ]
+    ],
+    "p": [
+     [
+      "Roki Sasaki",
+      "2.35",
+      9
+     ],
+     [
+      "Atsuki Taneichi",
+      "3.06",
+      7
+     ],
+     [
+      "Kazuya Ojima",
+      "3.41",
+      6
+     ],
+     [
+      "Yuji Nishino",
+      "3.24",
+      6
+     ],
+     [
+      "Cristopher Crisostomo",
+      "2.71",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Kou Matsukawa",
+      "C",
+      ".240",
+      2,
+      4
+     ],
+     [
+      "Ryusei Terachi",
+      "C",
+      ".245",
+      1,
+      4
+     ],
+     [
+      "Misho Nishikawa",
+      "CF",
+      ".265",
+      3,
+      5
+     ],
+     [
+      "Daito Yamamoto",
+      "RF",
+      ".255",
+      4,
+      5
+     ],
+     [
+      "Hisanori Yasuda",
+      "1B",
+      ".260",
+      6,
+      6
+     ]
+    ]
+   },
+   {
+    "c": "RAK",
+    "n": "Tohoku Rakuten Golden Eagles",
+    "b": [
+     [
+      "Yuya Ogo",
+      "RF",
+      ".257",
+      7,
+      6
+     ],
+     [
+      "Hiroto Kobukata",
+      "2B",
+      ".229",
+      3,
+      4
+     ],
+     [
+      "Ryosuke Tatsumi",
+      "CF",
+      ".294",
+      7,
+      8
+     ],
+     [
+      "Hideto Asamura",
+      "1B",
+      ".253",
+      14,
+      7
+     ],
+     [
+      "Daichi Suzuki",
+      "3B",
+      ".266",
+      4,
+      6
+     ],
+     [
+      "Maikel Franco",
+      "DH",
+      ".218",
+      8,
+      5
+     ],
+     [
+      "Itsuki Murabayashi",
+      "SS",
+      ".241",
+      6,
+      5
+     ],
+     [
+      "Hikaru Ohta",
+      "C",
+      ".196",
+      2,
+      3
+     ],
+     [
+      "Toshiki Abe",
+      "LF",
+      ".227",
+      9,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Takahisa Hayakawa",
+      "2.54",
+      8
+     ],
+     [
+      "Takayuki Kishi",
+      "2.83",
+      7
+     ],
+     [
+      "Masaru Fujii",
+      "2.93",
+      7
+     ],
+     [
+      "Cody Ponce",
+      "3.35",
+      6
+     ],
+     [
+      "Masahiro Tanaka",
+      "4.50",
+      4
+     ]
+    ],
+    "s": [
+     [
+      "Takaya Tanaka",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "YG Yasuda",
+      "C",
+      ".250",
+      3,
+      5
+     ],
+     [
+      "Rui Muneyama",
+      "SS",
+      ".260",
+      2,
+      5
+     ],
+     [
+      "Luke Voit",
+      "1B",
+      ".255",
+      15,
+      7
+     ],
+     [
+      "Kazuki Tanaka",
+      "LF",
+      ".260",
+      3,
+      5
+     ]
+    ]
+   },
+   {
+    "c": "ORI",
+    "n": "Orix Buffaloes",
+    "b": [
+     [
+      "Ryoma Nishikawa",
+      "LF",
+      ".258",
+      7,
+      6
+     ],
+     [
+      "Masahiro Nishino",
+      "2B",
+      ".300",
+      1,
+      6
+     ],
+     [
+      "Tomoya Mori",
+      "DH",
+      ".281",
+      9,
+      7
+     ],
+     [
+      "Leandro Cedeno",
+      "1B",
+      ".260",
+      15,
+      7
+     ],
+     [
+      "Ryo Ohta",
+      "CF",
+      ".288",
+      6,
+      7
+     ],
+     [
+      "Kotaro Kurebayashi",
+      "SS",
+      ".247",
+      2,
+      5
+     ],
+     [
+      "Yuma Mune",
+      "3B",
+      ".235",
+      1,
+      4
+     ],
+     [
+      "Kenya Wakatsuki",
+      "C",
+      ".201",
+      3,
+      3
+     ],
+     [
+      "Tokumasa Chano",
+      "RF",
+      ".268",
+      1,
+      5
+     ]
+    ],
+    "p": [
+     [
+      "Hiroya Miyagi",
+      "1.91",
+      10
+     ],
+     [
+      "Ryuhei Sotani",
+      "2.34",
+      8
+     ],
+     [
+      "Anderson Espinoza",
+      "2.64",
+      7
+     ],
+     [
+      "Daiki Tajima",
+      "3.05",
+      6
+     ],
+     [
+      "Shunpeita Yamashita",
+      "3.42",
+      6
+     ]
+    ],
+    "s": [
+     [
+      "Yutaro Sugimoto",
+      "RF",
+      ".270",
+      18,
+      8
+     ],
+     [
+      "Yuma Tongu",
+      "3B",
+      ".260",
+      6,
+      6
+     ],
+     [
+      "Keita Nakagawa",
+      "1B",
+      ".265",
+      5,
+      6
+     ],
+     [
+      "Taishi Hirooka",
+      "SS",
+      ".255",
+      2,
+      5
+     ],
+     [
+      "Koji Ohshiro",
+      "C",
+      ".240",
+      2,
+      4
+     ]
+    ]
+   },
+   {
+    "c": "SEI",
+    "n": "Saitama Seibu Lions",
+    "b": [
+     [
+      "Sosuke Genda",
+      "SS",
+      ".264",
+      3,
+      6
+     ],
+     [
+      "Shuta Tonosaki",
+      "2B",
+      ".227",
+      7,
+      5
+     ],
+     [
+      "Ryusei Sato",
+      "3B",
+      ".244",
+      7,
+      6
+     ],
+     [
+      "Takeya Nakamura",
+      "DH",
+      ".191",
+      7,
+      4
+     ],
+     [
+      "Manaya Nishikawa",
+      "CF",
+      ".227",
+      6,
+      4
+     ],
+     [
+      "Junichiro Kishi",
+      "LF",
+      ".216",
+      6,
+      4
+     ],
+     [
+      "Daiju Nomura",
+      "1B",
+      ".225",
+      5,
+      4
+     ],
+     [
+      "Shota Hiranuma",
+      "RF",
+      ".265",
+      0,
+      5
+     ],
+     [
+      "Yuto Koga",
+      "C",
+      ".228",
+      3,
+      4
+     ]
+    ],
+    "p": [
+     [
+      "Tatsuya Imai",
+      "2.34",
+      8
+     ],
+     [
+      "Natsuki Takeuchi",
+      "2.17",
+      8
+     ],
+     [
+      "Chihiro Sumida",
+      "2.76",
+      7
+     ],
+     [
+      "Kaima Taira",
+      "3.10",
+      6
+     ],
+     [
+      "Yutaro Watanabe",
+      "2.67",
+      7
+     ]
+    ],
+    "s": [
+     [
+      "Taiga Kojima",
+      "C",
+      ".240",
+      1,
+      4
+     ],
+     [
+      "Sena Tsuge",
+      "C",
+      ".245",
+      2,
+      4
+     ],
+     [
+      "Tyler Nevin",
+      "1B",
+      ".255",
+      8,
+      6
+     ],
+     [
+      "Seiya Watanabe",
+      "LF",
+      ".260",
+      3,
+      5
+     ],
+     [
+      "Alexander Canario",
+      "RF",
+      ".250",
+      8,
+      6
+     ]
+    ]
+   }
+  ]
+ }
+}
